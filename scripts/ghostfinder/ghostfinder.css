@@ -18,3 +18,11 @@
 
 /* Automatically retrieved script version */
 .ghost-meta strong.version-value{color:var(--green,#65d98b)}
+
+/* Readable metadata panel over the hero artwork */
+.ghost-meta{position:relative;z-index:2;gap:28px;margin-top:38px;padding:18px 20px;border:1px solid rgba(133,160,187,.32);border-radius:10px;background:rgba(5,12,21,.88);backdrop-filter:blur(8px);box-shadow:0 10px 28px rgba(0,0,0,.24)}
+.ghost-meta div{min-width:145px;gap:7px}
+.ghost-meta span{color:#c0ccda;font-size:12px;font-weight:600}
+.ghost-meta strong{color:#f4f7fb;font-size:14px;line-height:1.45}
+.ghost-meta strong.version-value{color:#65df91}
+@media(max-width:700px){.ghost-meta{gap:16px;padding:15px}.ghost-meta div{min-width:calc(50% - 12px)}}
