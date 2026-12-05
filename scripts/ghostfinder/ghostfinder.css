@@ -1,5 +1,8 @@
-.ghost-hero{position:relative;isolation:isolate;overflow:hidden;padding:88px 0 62px;background:radial-gradient(ellipse at 82% 45%,#203b53 0%,rgba(20,37,55,.45) 30%,transparent 62%),linear-gradient(115deg,#07111d,#101d2c 58%,#0b1420);border-bottom:1px solid var(--line)}
-.ghost-hero::after{content:"⌖";position:absolute;z-index:-1;right:13%;top:8%;width:360px;height:360px;border:1px solid #d9a44135;border-radius:50%;display:grid;place-items:center;color:#d9a44122;font-size:210px;box-shadow:0 0 0 42px #d9a44108,0 0 0 90px #d9a44106}
+.ghost-hero{position:relative;isolation:isolate;overflow:hidden;padding:88px 0 62px;background:#07111d;border-bottom:1px solid var(--line)}
+/* Three-layer hero: dark base image, battlefield artwork, then live page content. */
+.ghost-hero::before,.ghost-hero::after{content:"";position:absolute;inset:0;pointer-events:none}
+.ghost-hero::before{z-index:-2;background:url("ghostfinder-background.webp") center/cover no-repeat}
+.ghost-hero::after{z-index:-1;background:linear-gradient(90deg,rgba(5,12,21,.94) 0%,rgba(5,12,21,.76) 28%,rgba(5,12,21,.28) 55%,rgba(5,12,21,.08) 100%),url("ghostfinder-hero.webp") center right/cover no-repeat}
 .ghost-hero-inner{position:relative;z-index:1}.ghost-hero h1{max-width:900px;font-size:clamp(48px,7vw,82px);letter-spacing:-.05em;line-height:1.04}.ghost-hero h1 span{color:var(--accent2)}
 .ghost-lead{max-width:760px;color:#b4c1d0;font-size:18px;line-height:1.75}.ghost-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .ghost-meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:48px;padding-top:22px;border-top:1px solid #334255}.ghost-meta div{display:flex;flex-direction:column;gap:5px}.ghost-meta span,.credit-list span{font-size:11px;color:var(--muted)}.ghost-meta strong{font-size:13px;color:var(--text)}
@@ -11,7 +14,7 @@
 .ghost-download-panel{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:34px;border:1px solid #354354;border-radius:12px;background:linear-gradient(115deg,#151f2c,#101722)}.ghost-download-panel>div:first-child{max-width:650px}.ghost-download-panel .ghost-actions{flex-direction:column;align-items:flex-start;flex-shrink:0;margin:0}
 .script-item-pending{cursor:default;opacity:.82}.script-item-pending .script-arrow{visibility:hidden}
 @media(max-width:1000px){.ghost-hero{padding:72px 0 52px}.ghost-feature-grid{grid-template-columns:repeat(2,1fr)}.ghost-credit-panel{grid-template-columns:1fr;gap:25px}.ghost-download-panel{align-items:flex-start;flex-direction:column}}
-@media(max-width:700px){.ghost-hero{padding:68px 0 48px}.ghost-hero::after{right:-150px;top:15%;width:260px;height:260px;font-size:140px}.ghost-hero-inner{padding-bottom:30px}.ghost-meta{gap:18px}.ghost-feature-grid{grid-template-columns:1fr}.ghost-feature{min-height:unset}.credit-list{grid-template-columns:1fr}.credit-list>div:last-child{grid-column:auto}.ghost-download-panel{padding:24px}}
+@media(max-width:700px){.ghost-hero{padding:68px 0 48px}.ghost-hero::after{background:linear-gradient(90deg,rgba(5,12,21,.96) 0%,rgba(5,12,21,.82) 48%,rgba(5,12,21,.4) 100%),url("ghostfinder-hero.webp") 58% center/cover no-repeat}.ghost-hero-inner{padding-bottom:30px}.ghost-meta{gap:18px}.ghost-feature-grid{grid-template-columns:1fr}.ghost-feature{min-height:unset}.credit-list{grid-template-columns:1fr}.credit-list>div:last-child{grid-column:auto}.ghost-download-panel{padding:24px}}
 
 /* Automatically retrieved script version */
 .ghost-meta strong.version-value{color:var(--green,#65d98b)}
