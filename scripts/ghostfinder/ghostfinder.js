@@ -11,7 +11,7 @@ apply(detect());const versionNode=document.querySelector("#ghostfinder-version")
 if(versionNode){
   fetch("../../api/ghostfinder-version",{cache:"no-store"})
     .then(r=>{if(!r.ok)throw new Error("Version endpoint unavailable");return r.json()})
-    .then(data=>{if(typeof data.version==="string" && /^\\d+(?:\\.\\d+){1,3}$/.test(data.version))versionNode.textContent=data.version;else throw new Error("Invalid version")})
+    .then(data=>{if(typeof data.version==="string" && /^\d+(?:\.\d+){1,3}$/.test(data.version))versionNode.textContent=data.version;else throw new Error("Invalid version")})
     .catch(()=>{versionNode.textContent="–";});
 }
 sel.addEventListener("change",()=>{try{localStorage.setItem(store,sel.value)}catch{}apply(sel.value)});
