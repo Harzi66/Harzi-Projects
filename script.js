@@ -1,4 +1,108 @@
 (() => {
+  const dictionaries = {
+    de: {
+      "Zum Inhalt springen":"Zum Inhalt springen","Menü öffnen":"Menü öffnen","Hauptnavigation":"Hauptnavigation",
+      "Projekte":"Projekte","Scripts":"Scripts","Quellcode":"Quellcode","Kontakt":"Kontakt",
+      "UNABHÄNGIGE PROJEKTE & ENTWICKLUNGEN":"UNABHÄNGIGE PROJEKTE & ENTWICKLUNGEN",
+      "Willkommen bei Harzi Projects. Hier findest du meine Projekte, Erweiterungen und Werkzeuge – mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Willkommen bei Harzi Projects. Hier findest du meine Projekte, Erweiterungen und Werkzeuge – mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.",
+      "Projekte entdecken":"Projekte entdecken","GitHub-Profil":"GitHub-Profil","GitHub als offizielle Quelle":"GitHub als offizielle Quelle","Direkte Downloads":"Direkte Downloads","Stetige Weiterentwicklung":"Stetige Weiterentwicklung",
+      "AUSGEWÄHLTE ENTWICKLUNGEN":"AUSGEWÄHLTE ENTWICKLUNGEN","Meine Projekte":"Meine Projekte","Die wichtigsten Projekte an einem Ort. Downloads und Quellcode führen jeweils zu den zugehörigen offiziellen GitHub-Seiten.":"Die wichtigsten Projekte an einem Ort. Downloads und Quellcode führen jeweils zu den zugehörigen offiziellen GitHub-Seiten.",
+      "Ein eigener Desktop-Client für C&C Tiberium Alliances – mit zusätzlichen Funktionen und Erweiterungsmöglichkeiten.":"Ein eigener Desktop-Client für C&C Tiberium Alliances – mit zusätzlichen Funktionen und Erweiterungsmöglichkeiten.","Aktuelle stabile Version":"Aktuelle stabile Version","Download / Releases ↗":"Download / Releases ↗","Repository ansehen":"Repository ansehen",
+      "Eine Sammlung von Erweiterungen und Userscripts für den Spielealltag – mit zentraler Verwaltung und Updates.":"Eine Sammlung von Erweiterungen und Userscripts für den Spielealltag – mit zentraler Verwaltung und Updates.","Scripts & Quellcode ↗":"Scripts & Quellcode ↗","Pack-Repository ↗":"Pack-Repository ↗",
+      "Informationen zur Browser-Erweiterung und ihrer Datenschutzdokumentation.":"Informationen zur Browser-Erweiterung und ihrer Datenschutzdokumentation.","Projektseite ↗":"Projektseite ↗","Datenschutzinfo ↗":"Datenschutzinfo ↗",
+      "ERWEITERUNGEN & WERKZEUGE":"ERWEITERUNGEN & WERKZEUGE","Scripts im Überblick":"Scripts im Überblick","Einige ausgewählte HE-Scripts. Die vollständige Sammlung und die jeweils aktuellen Dateien findest du im zentralen Repository.":"Einige ausgewählte HE-Scripts. Die vollständige Sammlung und die jeweils aktuellen Dateien findest du im zentralen Repository.",
+      "Suche und Auswertung von Spielobjekten":"Suche und Auswertung von Spielobjekten","Werkzeuge rund um den Sektorwechsel":"Werkzeuge rund um den Sektorwechsel","Unterstützung bei der Raidplanung":"Unterstützung bei der Raidplanung","Werkzeuge für Gebäude und Off-Aufstellungen":"Werkzeuge für Gebäude und Off-Aufstellungen","Informationen und Auswertungen zu POI-Boni":"Informationen und Auswertungen zu POI-Boni","Analyse und Darstellung von Tunnel-Reichweiten":"Analyse und Darstellung von Tunnel-Reichweiten","Alle Scripts auf GitHub ansehen ↗":"Alle Scripts auf GitHub ansehen ↗",
+      "TRANSPARENT & NACHVOLLZIEHBAR":"TRANSPARENT & NACHVOLLZIEHBAR","Die offiziellen Quellen.":"Die offiziellen Quellen.","Die Website ist die zentrale Übersicht. Die eigentlichen Projektdateien, Releases und Updates bleiben bei GitHub und den jeweiligen offiziellen Veröffentlichungsplattformen.":"Die Website ist die zentrale Übersicht. Die eigentlichen Projektdateien, Releases und Updates bleiben bei GitHub und den jeweiligen offiziellen Veröffentlichungsplattformen.","Harzi66 auf GitHub ↗":"Harzi66 auf GitHub ↗",
+      "FRAGEN / FEHLER / ANREGUNGEN":"FRAGEN / FEHLER / ANREGUNGEN","Ein Projekt. Eine Idee.":"Ein Projekt. Eine Idee.","Ein direkter Austausch.":"Ein direkter Austausch.","Für Fehlerberichte und technische Rückmeldungen nutze bitte die Issues im jeweiligen GitHub-Repository.":"Für Fehlerberichte und technische Rückmeldungen nutze bitte die Issues im jeweiligen GitHub-Repository.","Zu GitHub ↗":"Zu GitHub ↗",
+      "Unabhängige Projekte und Tools.":"Unabhängige Projekte und Tools.","Impressum":"Impressum","Datenschutz":"Datenschutz","Made with care · Hosted on Cloudflare Pages":"Made with care · Hosted on Cloudflare Pages"
+    },
+    en: {
+      "Zum Inhalt springen":"Skip to content","Menü öffnen":"Open menu","Hauptnavigation":"Main navigation",
+      "Projekte":"Projects","Scripts":"Scripts","Quellcode":"Source code","Kontakt":"Contact",
+      "UNABHÄNGIGE PROJEKTE & ENTWICKLUNGEN":"INDEPENDENT PROJECTS & DEVELOPMENTS",
+      "Willkommen bei Harzi Projects. Hier findest du meine Projekte, Erweiterungen und Werkzeuge – mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Welcome to Harzi Projects. Explore my projects, extensions and tools, with key information, downloads and direct links to the official sources.",
+      "Projekte entdecken":"Explore projects","GitHub-Profil":"GitHub profile","GitHub als offizielle Quelle":"GitHub as the official source","Direkte Downloads":"Direct downloads","Stetige Weiterentwicklung":"Ongoing development",
+      "AUSGEWÄHLTE ENTWICKLUNGEN":"SELECTED PROJECTS","Meine Projekte":"My projects","Die wichtigsten Projekte an einem Ort. Downloads und Quellcode führen jeweils zu den zugehörigen offiziellen GitHub-Seiten.":"The key projects in one place. Downloads and source code link to their respective official GitHub pages.",
+      "Ein eigener Desktop-Client für C&C Tiberium Alliances – mit zusätzlichen Funktionen und Erweiterungsmöglichkeiten.":"A dedicated desktop client for C&C Tiberium Alliances, with additional features and room to expand.","Aktuelle stabile Version":"Current stable version","Download / Releases ↗":"Download / Releases ↗","Repository ansehen":"View repository",
+      "Eine Sammlung von Erweiterungen und Userscripts für den Spielealltag – mit zentraler Verwaltung und Updates.":"A collection of extensions and userscripts for everyday gameplay, with centralized management and updates.","Scripts & Quellcode ↗":"Scripts & source code ↗","Pack-Repository ↗":"Pack repository ↗",
+      "Informationen zur Browser-Erweiterung und ihrer Datenschutzdokumentation.":"Information about the browser extension and its privacy documentation.","Projektseite ↗":"Project page ↗","Datenschutzinfo ↗":"Privacy information ↗",
+      "ERWEITERUNGEN & WERKZEUGE":"EXTENSIONS & TOOLS","Scripts im Überblick":"Scripts overview","Einige ausgewählte HE-Scripts. Die vollständige Sammlung und die jeweils aktuellen Dateien findest du im zentralen Repository.":"A selection of HE scripts. Find the complete collection and the latest files in the central repository.",
+      "Suche und Auswertung von Spielobjekten":"Search and analysis of in-game objects","Werkzeuge rund um den Sektorwechsel":"Tools for sector changes","Unterstützung bei der Raidplanung":"Support for raid planning","Werkzeuge für Gebäude und Off-Aufstellungen":"Tools for buildings and offensive formations","Informationen und Auswertungen zu POI-Boni":"Information and analysis of POI bonuses","Analyse und Darstellung von Tunnel-Reichweiten":"Analysis and display of tunnel ranges","Alle Scripts auf GitHub ansehen ↗":"View all scripts on GitHub ↗",
+      "TRANSPARENT & NACHVOLLZIEHBAR":"TRANSPARENT & TRACEABLE","Die offiziellen Quellen.":"The official sources.","Die Website ist die zentrale Übersicht. Die eigentlichen Projektdateien, Releases und Updates bleiben bei GitHub und den jeweiligen offiziellen Veröffentlichungsplattformen.":"This website is the central overview. The actual project files, releases and updates remain on GitHub and the respective official distribution platforms.","Harzi66 auf GitHub ↗":"Harzi66 on GitHub ↗",
+      "FRAGEN / FEHLER / ANREGUNGEN":"QUESTIONS / BUGS / SUGGESTIONS","Ein Projekt. Eine Idee.":"One project. One idea.","Ein direkter Austausch.":"Let’s talk.","Für Fehlerberichte und technische Rückmeldungen nutze bitte die Issues im jeweiligen GitHub-Repository.":"For bug reports and technical feedback, please use the Issues section of the relevant GitHub repository.","Zu GitHub ↗":"Go to GitHub ↗",
+      "Unabhängige Projekte und Tools.":"Independent projects and tools.","Impressum":"Legal notice","Datenschutz":"Privacy","Made with care · Hosted on Cloudflare Pages":"Made with care · Hosted on Cloudflare Pages"
+    },
+    fr: {
+      "Zum Inhalt springen":"Aller au contenu","Menü öffnen":"Ouvrir le menu","Hauptnavigation":"Navigation principale",
+      "Projekte":"Projets","Scripts":"Scripts","Quellcode":"Code source","Kontakt":"Contact",
+      "UNABHÄNGIGE PROJEKTE & ENTWICKLUNGEN":"PROJETS ET DÉVELOPPEMENTS INDÉPENDANTS",
+      "Willkommen bei Harzi Projects. Hier findest du meine Projekte, Erweiterungen und Werkzeuge – mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Bienvenue sur Harzi Projects. Découvrez mes projets, extensions et outils, avec des informations essentielles, des téléchargements et des liens directs vers les sources officielles.",
+      "Projekte entdecken":"Découvrir les projets","GitHub-Profil":"Profil GitHub","GitHub als offizielle Quelle":"GitHub comme source officielle","Direkte Downloads":"Téléchargements directs","Stetige Weiterentwicklung":"Développement continu",
+      "AUSGEWÄHLTE ENTWICKLUNGEN":"PROJETS SÉLECTIONNÉS","Meine Projekte":"Mes projets","Die wichtigsten Projekte an einem Ort. Downloads und Quellcode führen jeweils zu den zugehörigen offiziellen GitHub-Seiten.":"Les principaux projets réunis au même endroit. Les téléchargements et le code source renvoient vers leurs pages GitHub officielles.",
+      "Ein eigener Desktop-Client für C&C Tiberium Alliances – mit zusätzlichen Funktionen und Erweiterungsmöglichkeiten.":"Un client de bureau dédié à C&C Tiberium Alliances, avec des fonctionnalités supplémentaires et des possibilités d’évolution.","Aktuelle stabile Version":"Version stable actuelle","Download / Releases ↗":"Télécharger / Versions ↗","Repository ansehen":"Voir le dépôt",
+      "Eine Sammlung von Erweiterungen und Userscripts für den Spielealltag – mit zentraler Verwaltung und Updates.":"Une collection d’extensions et de scripts utilisateur pour le jeu, avec une gestion centralisée et des mises à jour.","Scripts & Quellcode ↗":"Scripts et code source ↗","Pack-Repository ↗":"Dépôt du pack ↗",
+      "Informationen zur Browser-Erweiterung und ihrer Datenschutzdokumentation.":"Informations sur l’extension de navigateur et sa documentation relative à la confidentialité.","Projektseite ↗":"Page du projet ↗","Datenschutzinfo ↗":"Informations de confidentialité ↗",
+      "ERWEITERUNGEN & WERKZEUGE":"EXTENSIONS ET OUTILS","Scripts im Überblick":"Aperçu des scripts","Einige ausgewählte HE-Scripts. Die vollständige Sammlung und die jeweils aktuellen Dateien findest du im zentralen Repository.":"Une sélection de scripts HE. Retrouvez la collection complète et les fichiers les plus récents dans le dépôt central.",
+      "Suche und Auswertung von Spielobjekten":"Recherche et analyse des objets du jeu","Werkzeuge rund um den Sektorwechsel":"Outils pour les changements de secteur","Unterstützung bei der Raidplanung":"Aide à la planification des raids","Werkzeuge für Gebäude und Off-Aufstellungen":"Outils pour les bâtiments et les formations offensives","Informationen und Auswertungen zu POI-Boni":"Informations et analyses des bonus POI","Analyse und Darstellung von Tunnel-Reichweiten":"Analyse et affichage des portées des tunnels","Alle Scripts auf GitHub ansehen ↗":"Voir tous les scripts sur GitHub ↗",
+      "TRANSPARENT & NACHVOLLZIEHBAR":"TRANSPARENT ET VÉRIFIABLE","Die offiziellen Quellen.":"Les sources officielles.","Die Website ist die zentrale Übersicht. Die eigentlichen Projektdateien, Releases und Updates bleiben bei GitHub und den jeweiligen offiziellen Veröffentlichungsplattformen.":"Ce site est le point d’information central. Les fichiers des projets, les versions et les mises à jour restent sur GitHub et les plateformes officielles de publication.","Harzi66 auf GitHub ↗":"Harzi66 sur GitHub ↗",
+      "FRAGEN / FEHLER / ANREGUNGEN":"QUESTIONS / ERREURS / SUGGESTIONS","Ein Projekt. Eine Idee.":"Un projet. Une idée.","Ein direkter Austausch.":"Échangeons directement.","Für Fehlerberichte und technische Rückmeldungen nutze bitte die Issues im jeweiligen GitHub-Repository.":"Pour signaler un problème ou transmettre un retour technique, utilisez la section Issues du dépôt GitHub concerné.","Zu GitHub ↗":"Accéder à GitHub ↗",
+      "Unabhängige Projekte und Tools.":"Projets et outils indépendants.","Impressum":"Mentions légales","Datenschutz":"Confidentialité","Made with care · Hosted on Cloudflare Pages":"Réalisé avec soin · Hébergé sur Cloudflare Pages"
+    },
+    es: {
+      "Zum Inhalt springen":"Saltar al contenido","Menü öffnen":"Abrir menú","Hauptnavigation":"Navegación principal",
+      "Projekte":"Proyectos","Scripts":"Scripts","Quellcode":"Código fuente","Kontakt":"Contacto",
+      "UNABHÄNGIGE PROJEKTE & ENTWICKLUNGEN":"PROYECTOS Y DESARROLLOS INDEPENDIENTES",
+      "Willkommen bei Harzi Projects. Hier findest du meine Projekte, Erweiterungen und Werkzeuge – mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Bienvenido a Harzi Projects. Descubre mis proyectos, extensiones y herramientas, con información esencial, descargas y enlaces directos a las fuentes oficiales.",
+      "Projekte entdecken":"Descubrir proyectos","GitHub-Profil":"Perfil de GitHub","GitHub als offizielle Quelle":"GitHub como fuente oficial","Direkte Downloads":"Descargas directas","Stetige Weiterentwicklung":"Desarrollo continuo",
+      "AUSGEWÄHLTE ENTWICKLUNGEN":"PROYECTOS DESTACADOS","Meine Projekte":"Mis proyectos","Die wichtigsten Projekte an einem Ort. Downloads und Quellcode führen jeweils zu den zugehörigen offiziellen GitHub-Seiten.":"Los proyectos principales en un solo lugar. Las descargas y el código fuente enlazan con sus páginas oficiales de GitHub.",
+      "Ein eigener Desktop-Client für C&C Tiberium Alliances – mit zusätzlichen Funktionen und Erweiterungsmöglichkeiten.":"Un cliente de escritorio propio para C&C Tiberium Alliances, con funciones adicionales y posibilidades de ampliación.","Aktuelle stabile Version":"Versión estable actual","Download / Releases ↗":"Descargar / Versiones ↗","Repository ansehen":"Ver repositorio",
+      "Eine Sammlung von Erweiterungen und Userscripts für den Spielealltag – mit zentraler Verwaltung und Updates.":"Una colección de extensiones y scripts de usuario para el juego, con administración centralizada y actualizaciones.","Scripts & Quellcode ↗":"Scripts y código fuente ↗","Pack-Repository ↗":"Repositorio del paquete ↗",
+      "Informationen zur Browser-Erweiterung und ihrer Datenschutzdokumentation.":"Información sobre la extensión del navegador y su documentación de privacidad.","Projektseite ↗":"Página del proyecto ↗","Datenschutzinfo ↗":"Información de privacidad ↗",
+      "ERWEITERUNGEN & WERKZEUGE":"EXTENSIONES Y HERRAMIENTAS","Scripts im Überblick":"Resumen de scripts","Einige ausgewählte HE-Scripts. Die vollständige Sammlung und die jeweils aktuellen Dateien findest du im zentralen Repository.":"Una selección de scripts HE. Encuentra la colección completa y los archivos más recientes en el repositorio central.",
+      "Suche und Auswertung von Spielobjekten":"Búsqueda y análisis de objetos del juego","Werkzeuge rund um den Sektorwechsel":"Herramientas para cambios de sector","Unterstützung bei der Raidplanung":"Ayuda para planificar incursiones","Werkzeuge für Gebäude und Off-Aufstellungen":"Herramientas para edificios y formaciones ofensivas","Informationen und Auswertungen zu POI-Boni":"Información y análisis de bonificaciones POI","Analyse und Darstellung von Tunnel-Reichweiten":"Análisis y visualización del alcance de túneles","Alle Scripts auf GitHub ansehen ↗":"Ver todos los scripts en GitHub ↗",
+      "TRANSPARENT & NACHVOLLZIEHBAR":"TRANSPARENTE Y VERIFICABLE","Die offiziellen Quellen.":"Las fuentes oficiales.","Die Website ist die zentrale Übersicht. Die eigentlichen Projektdateien, Releases und Updates bleiben bei GitHub und den jeweiligen offiziellen Veröffentlichungsplattformen.":"Este sitio web es el resumen central. Los archivos de los proyectos, las versiones y las actualizaciones permanecen en GitHub y en las plataformas oficiales de publicación.","Harzi66 auf GitHub ↗":"Harzi66 en GitHub ↗",
+      "FRAGEN / FEHLER / ANREGUNGEN":"PREGUNTAS / ERRORES / SUGERENCIAS","Ein Projekt. Eine Idee.":"Un proyecto. Una idea.","Ein direkter Austausch.":"Hablemos.","Für Fehlerberichte und technische Rückmeldungen nutze bitte die Issues im jeweiligen GitHub-Repository.":"Para informar de errores y enviar comentarios técnicos, utiliza la sección Issues del repositorio de GitHub correspondiente.","Zu GitHub ↗":"Ir a GitHub ↗",
+      "Unabhängige Projekte und Tools.":"Proyectos y herramientas independientes.","Impressum":"Aviso legal","Datenschutz":"Privacidad","Made with care · Hosted on Cloudflare Pages":"Hecho con dedicación · Alojado en Cloudflare Pages"
+    }
+  };
+  const supported = Object.keys(dictionaries);
+  const storageKey = "harzi-projects-language";
+  const getSaved = () => { try { const v = localStorage.getItem(storageKey); return supported.includes(v) ? v : null; } catch { return null; } };
+  const detect = () => {
+    const preferences = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+    for (const preference of preferences) {
+      const code = String(preference).toLowerCase().split(/[-_]/)[0];
+      if (supported.includes(code)) return code;
+    }
+    return "en";
+  };
+  const selector = document.querySelector("#language-select");
+  const applyLanguage = (language) => {
+    const lang = supported.includes(language) ? language : "en";
+    const dictionary = dictionaries[lang];
+    document.documentElement.lang = lang;
+    document.title = lang === "de" ? "Harzi Projects – Tools, Clients & Scripts" : dictionary["Die offiziellen Quellen."] || "Harzi Projects – Tools, Clients & Scripts";
+    const meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.content = lang === "de" ? "Harzi Projects – Clients, Scriptpacks und Tools rund um Command & Conquer: Tiberium Alliances." : "Harzi Projects – clients, script packs and tools for Command & Conquer: Tiberium Alliances.";
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      const original = node.nodeValue;
+      const trimmed = original.trim();
+      if (Object.prototype.hasOwnProperty.call(dictionary, trimmed)) {
+        node.nodeValue = original.replace(trimmed, dictionary[trimmed]);
+      }
+    }
+    const skip = document.querySelector(".skip-link");
+    if (skip) skip.textContent = dictionary["Zum Inhalt springen"];
+    const label = document.querySelector("#language-label");
+    if (label) label.textContent = lang === "de" ? "Sprache auswählen" : lang === "fr" ? "Choisir la langue" : lang === "es" ? "Elegir idioma" : "Choose language";
+    const nav = document.querySelector("#primary-nav");
+    if (nav) nav.setAttribute("aria-label", dictionary["Hauptnavigation"]);
+    const menuLabel = document.querySelector(".menu-toggle .sr-only");
+    if (menuLabel) menuLabel.textContent = dictionary["Menü öffnen"];
+    if (selector) selector.value = lang;
+  };
   const menuButton = document.querySelector(".menu-toggle");
   const nav = document.querySelector("#primary-nav");
   if (menuButton && nav) {
@@ -13,6 +117,11 @@
       }
     });
   }
+  applyLanguage(getSaved() || detect());
+  if (selector) selector.addEventListener("change", () => {
+    try { localStorage.setItem(storageKey, selector.value); } catch {}
+    applyLanguage(selector.value);
+  });
   const year = document.querySelector("#year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
