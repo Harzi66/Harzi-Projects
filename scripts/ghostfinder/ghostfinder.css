@@ -12,3 +12,6 @@
 .script-item-pending{cursor:default;opacity:.82}.script-item-pending .script-arrow{visibility:hidden}
 @media(max-width:1000px){.ghost-hero{padding:72px 0 52px}.ghost-feature-grid{grid-template-columns:repeat(2,1fr)}.ghost-credit-panel{grid-template-columns:1fr;gap:25px}.ghost-download-panel{align-items:flex-start;flex-direction:column}}
 @media(max-width:700px){.ghost-hero{padding:68px 0 48px}.ghost-hero::after{right:-150px;top:15%;width:260px;height:260px;font-size:140px}.ghost-hero-inner{padding-bottom:30px}.ghost-meta{gap:18px}.ghost-feature-grid{grid-template-columns:1fr}.ghost-feature{min-height:unset}.credit-list{grid-template-columns:1fr}.credit-list>div:last-child{grid-column:auto}.ghost-download-panel{padding:24px}}
+
+/* Automatically retrieved script version */
+.ghost-meta strong.version-value{color:var(--green,#65d98b)}
