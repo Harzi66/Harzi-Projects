@@ -94,3 +94,5 @@ h1 span,.contact-inner h2 span{color:var(--accent2)}
 .language-picker select:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
 @media(max-width:620px){.language-picker{margin-left:auto;margin-right:8px}.language-picker select{min-height:32px;padding-inline:8px}}
 \n.icon-pack-chrome{background:#202e40;color:var(--accent2)}.icon-pack-chrome svg{display:block;width:31px;height:31px}\n
+.icon-firefox{background:#263326;color:#ff9b45}
+.icon-firefox svg{display:block;width:34px;height:34px}
