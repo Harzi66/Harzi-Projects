@@ -1,6 +1,7 @@
 (() => {
   const dictionaries = {
     de: {
+      "Projekt ansehen & mehr erfahren ↗":"Projekt ansehen & mehr erfahren ↗",
       "Tools, Clients & Scripts":"Tools, Clients & Scripts","zum Thema C&C-TA":"zum Thema C&C-TA",
       "Zum Inhalt springen":"Zum Inhalt springen","Menü öffnen":"Menü öffnen","Hauptnavigation":"Hauptnavigation",
       "Projekte":"Projekte","Scripts":"Scripts","Quellcode":"Quellcode","Kontakt":"Kontakt",
@@ -18,6 +19,7 @@
       "Unabhängige Projekte und Tools.":"Unabhängige Projekte und Tools.","Impressum":"Impressum","Datenschutz":"Datenschutz","Made with care · Hosted on Cloudflare Pages":"Made with care · Hosted on Cloudflare Pages"
     },
     en: {
+      "Projekt ansehen & mehr erfahren ↗":"View project & learn more ↗",
       "Tools, Clients & Scripts":"Tools, Clients & Scripts","zum Thema C&C-TA":"for C&C-TA",
       "Zum Inhalt springen":"Skip to content","Menü öffnen":"Open menu","Hauptnavigation":"Main navigation",
       "Projekte":"Projects","Scripts":"Scripts","Quellcode":"Source code","Kontakt":"Contact",
@@ -35,6 +37,7 @@
       "Unabhängige Projekte und Tools.":"Independent projects and tools.","Impressum":"Legal notice","Datenschutz":"Privacy","Made with care · Hosted on Cloudflare Pages":"Made with care · Hosted on Cloudflare Pages"
     },
     fr: {
+      "Projekt ansehen & mehr erfahren ↗":"Voir le projet et en savoir plus ↗",
       "Tools, Clients & Scripts":"Outils, clients et scripts","zum Thema C&C-TA":"pour C&C-TA",
       "Zum Inhalt springen":"Aller au contenu","Menü öffnen":"Ouvrir le menu","Hauptnavigation":"Navigation principale",
       "Projekte":"Projets","Scripts":"Scripts","Quellcode":"Code source","Kontakt":"Contact",
@@ -52,6 +55,7 @@
       "Unabhängige Projekte und Tools.":"Projets et outils indépendants.","Impressum":"Mentions légales","Datenschutz":"Confidentialité","Made with care · Hosted on Cloudflare Pages":"Réalisé avec soin · Hébergé sur Cloudflare Pages"
     },
     es: {
+      "Projekt ansehen & mehr erfahren ↗":"Ver proyecto y más información ↗",
       "Tools, Clients & Scripts":"Herramientas, clientes y scripts","zum Thema C&C-TA":"para C&C-TA",
       "Zum Inhalt springen":"Saltar al contenido","Menü öffnen":"Abrir menú","Hauptnavigation":"Navegación principal",
       "Projekte":"Proyectos","Scripts":"Scripts","Quellcode":"Código fuente","Kontakt":"Contacto",
