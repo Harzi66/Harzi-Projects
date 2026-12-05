@@ -77,26 +77,42 @@
     return "en";
   };
   const selector = document.querySelector("#language-select");
+
+  // Keep the original page text so every language can be selected immediately,
+  // even after one or more previous language changes.
+  const originalTextNodes = [];
+  const textWalker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let textNode;
+  while ((textNode = textWalker.nextNode())) {
+    originalTextNodes.push({ node: textNode, original: textNode.nodeValue });
+  }
+
+  const pageSettings = {
+    de: { title: "Harzi Projects – Tools, Clients & Scripts", meta: "Harzi Projects – Clients, Scriptpacks und Tools rund um Command & Conquer: Tiberium Alliances.", languageLabel: "Sprache auswählen" },
+    en: { title: "Harzi Projects – Tools, Clients & Scripts", meta: "Harzi Projects – clients, script packs and tools for Command & Conquer: Tiberium Alliances.", languageLabel: "Choose language" },
+    fr: { title: "Harzi Projects – Outils, clients et scripts", meta: "Harzi Projects – clients, packs de scripts et outils pour Command & Conquer: Tiberium Alliances.", languageLabel: "Choisir la langue" },
+    es: { title: "Harzi Projects – Herramientas, clientes y scripts", meta: "Harzi Projects – clientes, paquetes de scripts y herramientas para Command & Conquer: Tiberium Alliances.", languageLabel: "Elegir idioma" }
+  };
+
   const applyLanguage = (language) => {
     const lang = supported.includes(language) ? language : "en";
     const dictionary = dictionaries[lang];
+    const settings = pageSettings[lang];
     document.documentElement.lang = lang;
-    document.title = lang === "de" ? "Harzi Projects – Tools, Clients & Scripts" : dictionary["Die offiziellen Quellen."] || "Harzi Projects – Tools, Clients & Scripts";
+    document.title = settings.title;
     const meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.content = lang === "de" ? "Harzi Projects – Clients, Scriptpacks und Tools rund um Command & Conquer: Tiberium Alliances." : "Harzi Projects – clients, script packs and tools for Command & Conquer: Tiberium Alliances.";
-    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-    let node;
-    while ((node = walker.nextNode())) {
-      const original = node.nodeValue;
+    if (meta) meta.content = settings.meta;
+
+    originalTextNodes.forEach(({ node, original }) => {
       const trimmed = original.trim();
-      if (Object.prototype.hasOwnProperty.call(dictionary, trimmed)) {
-        node.nodeValue = original.replace(trimmed, dictionary[trimmed]);
-      }
-    }
-    const skip = document.querySelector(".skip-link");
-    if (skip) skip.textContent = dictionary["Zum Inhalt springen"];
+      const translated = Object.prototype.hasOwnProperty.call(dictionary, trimmed)
+        ? dictionary[trimmed]
+        : trimmed;
+      node.nodeValue = original.replace(trimmed, translated);
+    });
+
     const label = document.querySelector("#language-label");
-    if (label) label.textContent = lang === "de" ? "Sprache auswählen" : lang === "fr" ? "Choisir la langue" : lang === "es" ? "Elegir idioma" : "Choose language";
+    if (label) label.textContent = settings.languageLabel;
     const nav = document.querySelector("#primary-nav");
     if (nav) nav.setAttribute("aria-label", dictionary["Hauptnavigation"]);
     const menuLabel = document.querySelector(".menu-toggle .sr-only");
