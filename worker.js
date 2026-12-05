@@ -18,7 +18,7 @@ export default {
         if (!upstream.ok) throw new Error("Mozilla Add-ons API returned " + upstream.status);
         const data = await upstream.json();
         const version = data?.current_version?.version;
-        if (typeof version !== "string" || !/^\\d+(?:\\.\\d+){1,3}$/.test(version)) {
+        if (typeof version !== "string" || !/^\d+(?:\.\d+){1,3}$/.test(version)) {
           throw new Error("No public version found in Mozilla Add-ons response");
         }
         const response = Response.json({ version, source: "Mozilla Add-ons API", checkedAt: new Date().toISOString() }, {
