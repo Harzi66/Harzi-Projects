@@ -18,9 +18,9 @@ export default {
         const appStart = xml.indexOf('<app appid="' + EXTENSION_ID + '"');
         const appEnd = appStart >= 0 ? xml.indexOf("</app>", appStart) : -1;
         const appXml = appEnd > appStart ? xml.slice(appStart, appEnd) : "";
-        const update = appXml.match(/<updatecheck\\b[^>]*>/i)?.[0] || "";
-        const status = update.match(/\\bstatus=["']([^"']+)["']/i)?.[1];
-        const version = update.match(/\\bversion=["']([0-9]+(?:\\.[0-9]+){1,3})["']/i)?.[1];
+        const update = appXml.match(/<updatecheck\b[^>]*>/i)?.[0] || "";
+        const status = update.match(/\bstatus=["']([^"']+)["']/i)?.[1];
+        const version = update.match(/\bversion=["']([0-9]+(?:\.[0-9]+){1,3})["']/i)?.[1];
         if (status !== "ok" || !version) throw new Error("No published version found in Google update response");
         const response = Response.json({ version, source: "Google Chrome Update Service", checkedAt: new Date().toISOString() }, { headers: { "Cache-Control": "public, max-age=" + CACHE_TTL } });
         ctx.waitUntil(cache.put(cacheKey, response.clone()));
