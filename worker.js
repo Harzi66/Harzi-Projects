@@ -17,7 +17,7 @@ export default {
         });
         if (!upstream.ok) throw new Error("Ghostfinder source returned " + upstream.status);
         const source = await upstream.text();
-        const version = source.match(/^\\s*\/\/\\s*@version\\s+([0-9]+(?:\\.[0-9]+){1,3})\\s*$/m)?.[1];
+        const version = source.match(/^\s*\/\/\s*@version\s+([0-9]+(?:\.[0-9]+){1,3})\s*$/m)?.[1];
         if (!version) throw new Error("No @version found in Ghostfinder userscript header");
         const response = Response.json({ version, source: "Ghostfinder userscript header", checkedAt: new Date().toISOString() }, {
           headers: { "Cache-Control": "public, max-age=" + CACHE_TTL }
