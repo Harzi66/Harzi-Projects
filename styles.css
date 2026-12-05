@@ -15,7 +15,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent2);outline-of
 .nav-links{display:flex;gap:30px;color:#b8c5d5;font-size:13px;font-weight:650}
 .nav-links a:hover,.footer-links a:hover{color:var(--accent2)}
 .menu-toggle{display:none;background:none;border:0;color:var(--text)}
-.hero{position:relative;isolation:isolate;overflow:hidden;min-height:570px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 75% 42%,#1b2b3c 0,transparent 48%),linear-gradient(115deg,#0b1018 35%,#101a27 100%)}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:570px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:#040e1a url("hero-background.webp") center center / cover no-repeat}
 .hero::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#0b1018 0%,rgba(11,16,24,.78) 26%,rgba(11,16,24,.28) 43%,transparent 62%);pointer-events:none}.hero::after{content:"";position:absolute;z-index:0;inset:0;background-image:url("hero-gdi-nod.png");background-repeat:no-repeat;background-size:auto 100%;background-position:right center;opacity:.98;-webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 22%,rgba(0,0,0,.25) 31%,black 48%);mask-image:linear-gradient(90deg,transparent 0%,transparent 22%,rgba(0,0,0,.25) 31%,black 48%);pointer-events:none}
 .hero-grid{position:absolute;z-index:0;inset:0;opacity:.13;background-image:linear-gradient(rgba(145,166,190,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(145,166,190,.12) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(90deg,black,transparent 88%);pointer-events:none}
 .hero-content{position:relative;z-index:2;padding-block:94px}
