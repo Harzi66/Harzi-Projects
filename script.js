@@ -146,6 +146,16 @@
     try { localStorage.setItem(storageKey, selector.value); } catch {}
     applyLanguage(selector.value);
   });
+  const versionNode = document.querySelector("#scriptpack-version");
+  if (versionNode) {
+    fetch("/api/chrome-extension-version", { headers: { "Accept": "application/json" } })
+      .then((response) => { if (!response.ok) throw new Error("Version lookup failed"); return response.json(); })
+      .then((data) => {
+        if (!/^\\d+(?:\\.\\d+){1,3}$/.test(data.version || "")) throw new Error("Invalid version response");
+        versionNode.textContent = "v" + data.version;
+      })
+      .catch(() => { versionNode.textContent = "–"; versionNode.title = "Versionsnummer derzeit nicht abrufbar"; });
+  }
   const year = document.querySelector("#year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
