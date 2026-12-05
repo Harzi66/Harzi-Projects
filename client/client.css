@@ -1,0 +1,23 @@
+.project-hero{position:relative;overflow:hidden;padding:88px 0 62px;background:radial-gradient(ellipse at 78% 35%,#1b2b3c 0,transparent 48%),linear-gradient(115deg,#0b1018 35%,#101a27 100%);border-bottom:1px solid var(--line)}
+.project-hero-inner{position:relative;z-index:1}
+.project-hero h1{max-width:900px;font-size:clamp(42px,7vw,76px);overflow-wrap:anywhere}
+.project-lead{max-width:720px;color:#b4c1d0;font-size:18px;line-height:1.75}
+.project-hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.project-facts{display:flex;gap:34px;flex-wrap:wrap;margin-top:52px;padding-top:22px;border-top:1px solid #334255}
+.project-facts div{display:flex;flex-direction:column;gap:4px}
+.project-facts span,.download-version span{font-size:11px;color:var(--muted)}
+.project-facts strong{font-size:14px;color:var(--text)}
+.project-content-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.project-content-grid h2,.download-panel h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-.04em;margin:0}
+.project-copy{color:var(--muted);font-size:14px;line-height:1.85}
+.feature-placeholder{min-height:250px;padding:38px;border:1px dashed #45566b;border-radius:12px;background:#111a26;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.feature-placeholder-icon{width:48px;height:48px;display:grid;place-items:center;border:1px solid #45566b;border-radius:10px;color:var(--accent2);font-size:24px;margin-bottom:16px}
+.feature-placeholder h3{margin:0 0 9px;font-size:18px}
+.feature-placeholder p{max-width:650px;margin:0;color:var(--muted);font-size:13px}
+.download-panel{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:35px;border:1px solid #354354;border-radius:12px;background:linear-gradient(115deg,#151f2c,#101722)}
+.download-panel>div:first-child{max-width:650px}
+.download-panel p:not(.eyebrow){color:var(--muted);font-size:13px;margin:15px 0}
+.download-version{display:flex;gap:18px;align-items:center;margin-top:20px}
+.download-version strong{color:var(--green);font-size:14px}
+.download-actions{display:flex;flex-direction:column;align-items:flex-start;gap:13px;flex-shrink:0}
+@media(max-width:700px){.project-content-grid{grid-template-columns:1fr;gap:20px}.download-panel{align-items:flex-start;flex-direction:column;padding:25px}.project-facts{gap:18px}.project-hero{padding:68px 0 48px}}
