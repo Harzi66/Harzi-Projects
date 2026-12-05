@@ -156,6 +156,16 @@
       })
       .catch(() => { versionNode.textContent = "–"; versionNode.title = "Versionsnummer derzeit nicht abrufbar"; });
   }
+  const firefoxVersionNode = document.querySelector("#firefox-addon-version");
+  if (firefoxVersionNode) {
+    fetch("/api/firefox-addon-version", { headers: { "Accept": "application/json" } })
+      .then((response) => { if (!response.ok) throw new Error("Firefox version lookup failed"); return response.json(); })
+      .then((data) => {
+        if (!/^\\d+(?:\\.\\d+){1,3}$/.test(data.version || "")) throw new Error("Invalid Firefox version response");
+        firefoxVersionNode.textContent = "v" + data.version;
+      })
+      .catch(() => { firefoxVersionNode.textContent = "–"; firefoxVersionNode.title = "Versionsnummer derzeit nicht abrufbar"; });
+  }
   const year = document.querySelector("#year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
