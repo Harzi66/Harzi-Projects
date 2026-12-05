@@ -161,7 +161,7 @@
     fetch("/api/firefox-addon-version", { headers: { "Accept": "application/json" } })
       .then((response) => { if (!response.ok) throw new Error("Firefox version lookup failed"); return response.json(); })
       .then((data) => {
-        if (!/^\\d+(?:\\.\\d+){1,3}$/.test(data.version || "")) throw new Error("Invalid Firefox version response");
+        if (!/^\d+(?:\.\d+){1,3}$/.test(data.version || "")) throw new Error("Invalid Firefox version response");
         firefoxVersionNode.textContent = "v" + data.version;
       })
       .catch(() => { firefoxVersionNode.textContent = "–"; firefoxVersionNode.title = "Versionsnummer derzeit nicht abrufbar"; });
