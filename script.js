@@ -1,10 +1,11 @@
 (() => {
   const dictionaries = {
     de: {
+      "Tools, Clients & Scripts":"Tools, Clients & Scripts","zum Thema C&C-TA":"zum Thema C&C-TA",
       "Zum Inhalt springen":"Zum Inhalt springen","Menü öffnen":"Menü öffnen","Hauptnavigation":"Hauptnavigation",
       "Projekte":"Projekte","Scripts":"Scripts","Quellcode":"Quellcode","Kontakt":"Kontakt",
       "UNABHÄNGIGE PROJEKTE & ENTWICKLUNGEN":"UNABHÄNGIGE PROJEKTE & ENTWICKLUNGEN",
-      "Willkommen bei Harzi Projects. Hier findest du meine Projekte, Erweiterungen und Werkzeuge – mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Willkommen bei Harzi Projects. Hier findest du meine Projekte, Erweiterungen und Werkzeuge – mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.",
+      "Willkommen bei Harzi Projects. Hier findest du meine & die Projekte, Erweiterungen und Werkzeuge anderer Autoren rund um das Thema C&C-TA mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Willkommen bei Harzi Projects. Hier findest du meine & die Projekte, Erweiterungen und Werkzeuge anderer Autoren rund um das Thema C&C-TA mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.",
       "Projekte entdecken":"Projekte entdecken","GitHub-Profil":"GitHub-Profil","GitHub als offizielle Quelle":"GitHub als offizielle Quelle","Direkte Downloads":"Direkte Downloads","Stetige Weiterentwicklung":"Stetige Weiterentwicklung",
       "AUSGEWÄHLTE ENTWICKLUNGEN":"AUSGEWÄHLTE ENTWICKLUNGEN","Meine Projekte":"Meine Projekte","Die wichtigsten Projekte an einem Ort. Downloads und Quellcode führen jeweils zu den zugehörigen offiziellen GitHub-Seiten.":"Die wichtigsten Projekte an einem Ort. Downloads und Quellcode führen jeweils zu den zugehörigen offiziellen GitHub-Seiten.",
       "Ein eigener Desktop-Client für C&C Tiberium Alliances – mit zusätzlichen Funktionen und Erweiterungsmöglichkeiten.":"Ein eigener Desktop-Client für C&C Tiberium Alliances – mit zusätzlichen Funktionen und Erweiterungsmöglichkeiten.","Aktuelle stabile Version":"Aktuelle stabile Version","Download / Releases ↗":"Download / Releases ↗","Repository ansehen":"Repository ansehen",
@@ -17,10 +18,11 @@
       "Unabhängige Projekte und Tools.":"Unabhängige Projekte und Tools.","Impressum":"Impressum","Datenschutz":"Datenschutz","Made with care · Hosted on Cloudflare Pages":"Made with care · Hosted on Cloudflare Pages"
     },
     en: {
+      "Tools, Clients & Scripts":"Tools, Clients & Scripts","zum Thema C&C-TA":"for C&C-TA",
       "Zum Inhalt springen":"Skip to content","Menü öffnen":"Open menu","Hauptnavigation":"Main navigation",
       "Projekte":"Projects","Scripts":"Scripts","Quellcode":"Source code","Kontakt":"Contact",
       "UNABHÄNGIGE PROJEKTE & ENTWICKLUNGEN":"INDEPENDENT PROJECTS & DEVELOPMENTS",
-      "Willkommen bei Harzi Projects. Hier findest du meine Projekte, Erweiterungen und Werkzeuge – mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Welcome to Harzi Projects. Explore my projects, extensions and tools, with key information, downloads and direct links to the official sources.",
+      "Willkommen bei Harzi Projects. Hier findest du meine & die Projekte, Erweiterungen und Werkzeuge anderer Autoren rund um das Thema C&C-TA mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Welcome to Harzi Projects. Here you will find my projects and those of other authors, including extensions and tools related to C&C-TA, with key information, downloads and direct links to the official sources.",
       "Projekte entdecken":"Explore projects","GitHub-Profil":"GitHub profile","GitHub als offizielle Quelle":"GitHub as the official source","Direkte Downloads":"Direct downloads","Stetige Weiterentwicklung":"Ongoing development",
       "AUSGEWÄHLTE ENTWICKLUNGEN":"SELECTED PROJECTS","Meine Projekte":"My projects","Die wichtigsten Projekte an einem Ort. Downloads und Quellcode führen jeweils zu den zugehörigen offiziellen GitHub-Seiten.":"The key projects in one place. Downloads and source code link to their respective official GitHub pages.",
       "Ein eigener Desktop-Client für C&C Tiberium Alliances – mit zusätzlichen Funktionen und Erweiterungsmöglichkeiten.":"A dedicated desktop client for C&C Tiberium Alliances, with additional features and room to expand.","Aktuelle stabile Version":"Current stable version","Download / Releases ↗":"Download / Releases ↗","Repository ansehen":"View repository",
@@ -33,10 +35,11 @@
       "Unabhängige Projekte und Tools.":"Independent projects and tools.","Impressum":"Legal notice","Datenschutz":"Privacy","Made with care · Hosted on Cloudflare Pages":"Made with care · Hosted on Cloudflare Pages"
     },
     fr: {
+      "Tools, Clients & Scripts":"Outils, clients et scripts","zum Thema C&C-TA":"pour C&C-TA",
       "Zum Inhalt springen":"Aller au contenu","Menü öffnen":"Ouvrir le menu","Hauptnavigation":"Navigation principale",
       "Projekte":"Projets","Scripts":"Scripts","Quellcode":"Code source","Kontakt":"Contact",
       "UNABHÄNGIGE PROJEKTE & ENTWICKLUNGEN":"PROJETS ET DÉVELOPPEMENTS INDÉPENDANTS",
-      "Willkommen bei Harzi Projects. Hier findest du meine Projekte, Erweiterungen und Werkzeuge – mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Bienvenue sur Harzi Projects. Découvrez mes projets, extensions et outils, avec des informations essentielles, des téléchargements et des liens directs vers les sources officielles.",
+      "Willkommen bei Harzi Projects. Hier findest du meine & die Projekte, Erweiterungen und Werkzeuge anderer Autoren rund um das Thema C&C-TA mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Bienvenue sur Harzi Projects. Vous trouverez ici mes projets ainsi que ceux d’autres auteurs, notamment des extensions et des outils autour de C&C-TA, avec des informations essentielles, des téléchargements et des liens directs vers les sources officielles.",
       "Projekte entdecken":"Découvrir les projets","GitHub-Profil":"Profil GitHub","GitHub als offizielle Quelle":"GitHub comme source officielle","Direkte Downloads":"Téléchargements directs","Stetige Weiterentwicklung":"Développement continu",
       "AUSGEWÄHLTE ENTWICKLUNGEN":"PROJETS SÉLECTIONNÉS","Meine Projekte":"Mes projets","Die wichtigsten Projekte an einem Ort. Downloads und Quellcode führen jeweils zu den zugehörigen offiziellen GitHub-Seiten.":"Les principaux projets réunis au même endroit. Les téléchargements et le code source renvoient vers leurs pages GitHub officielles.",
       "Ein eigener Desktop-Client für C&C Tiberium Alliances – mit zusätzlichen Funktionen und Erweiterungsmöglichkeiten.":"Un client de bureau dédié à C&C Tiberium Alliances, avec des fonctionnalités supplémentaires et des possibilités d’évolution.","Aktuelle stabile Version":"Version stable actuelle","Download / Releases ↗":"Télécharger / Versions ↗","Repository ansehen":"Voir le dépôt",
@@ -49,10 +52,11 @@
       "Unabhängige Projekte und Tools.":"Projets et outils indépendants.","Impressum":"Mentions légales","Datenschutz":"Confidentialité","Made with care · Hosted on Cloudflare Pages":"Réalisé avec soin · Hébergé sur Cloudflare Pages"
     },
     es: {
+      "Tools, Clients & Scripts":"Herramientas, clientes y scripts","zum Thema C&C-TA":"para C&C-TA",
       "Zum Inhalt springen":"Saltar al contenido","Menü öffnen":"Abrir menú","Hauptnavigation":"Navegación principal",
       "Projekte":"Proyectos","Scripts":"Scripts","Quellcode":"Código fuente","Kontakt":"Contacto",
       "UNABHÄNGIGE PROJEKTE & ENTWICKLUNGEN":"PROYECTOS Y DESARROLLOS INDEPENDIENTES",
-      "Willkommen bei Harzi Projects. Hier findest du meine Projekte, Erweiterungen und Werkzeuge – mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Bienvenido a Harzi Projects. Descubre mis proyectos, extensiones y herramientas, con información esencial, descargas y enlaces directos a las fuentes oficiales.",
+      "Willkommen bei Harzi Projects. Hier findest du meine & die Projekte, Erweiterungen und Werkzeuge anderer Autoren rund um das Thema C&C-TA mit zentralen Informationen, Downloads und direkten Links zu den offiziellen Quellen.":"Bienvenido a Harzi Projects. Aquí encontrarás mis proyectos y los de otros autores, incluidas extensiones y herramientas relacionadas con C&C-TA, con información esencial, descargas y enlaces directos a las fuentes oficiales.",
       "Projekte entdecken":"Descubrir proyectos","GitHub-Profil":"Perfil de GitHub","GitHub als offizielle Quelle":"GitHub como fuente oficial","Direkte Downloads":"Descargas directas","Stetige Weiterentwicklung":"Desarrollo continuo",
       "AUSGEWÄHLTE ENTWICKLUNGEN":"PROYECTOS DESTACADOS","Meine Projekte":"Mis proyectos","Die wichtigsten Projekte an einem Ort. Downloads und Quellcode führen jeweils zu den zugehörigen offiziellen GitHub-Seiten.":"Los proyectos principales en un solo lugar. Las descargas y el código fuente enlazan con sus páginas oficiales de GitHub.",
       "Ein eigener Desktop-Client für C&C Tiberium Alliances – mit zusätzlichen Funktionen und Erweiterungsmöglichkeiten.":"Un cliente de escritorio propio para C&C Tiberium Alliances, con funciones adicionales y posibilidades de ampliación.","Aktuelle stabile Version":"Versión estable actual","Download / Releases ↗":"Descargar / Versiones ↗","Repository ansehen":"Ver repositorio",
