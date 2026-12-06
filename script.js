@@ -1,7 +1,7 @@
 (() => {
   const dictionaries = {
     de: {
-      "Die folgenden Scripts benötigen entweder Greasemonkey, Tampermonkey oder Violentmonkey. Außerdem wird immer der Wrapper benötigt!":"Die folgenden Scripts benötigen entweder Greasemonkey, Tampermonkey oder Violentmonkey. Außerdem wird immer der Wrapper benötigt!",
+      "Die folgenden Scripts benötigen, wenn man sie ohne eines meiner obigen Projekte ausführen möchte, entweder Greasemonkey, Tampermonkey oder Violentmonkey. Außerdem wird immer der Wrapper benötigt!":"Die folgenden Scripts benötigen, wenn man sie ohne eines meiner obigen Projekte ausführen möchte, entweder Greasemonkey, Tampermonkey oder Violentmonkey. Außerdem wird immer der Wrapper benötigt!",
       "Projekt ansehen & mehr erfahren ↗":"Projekt ansehen & mehr erfahren ↗",
       "Tools, Clients & Scripts":"Tools, Clients & Scripts","zum Thema C&C-TA":"zum Thema C&C-TA",
       "Zum Inhalt springen":"Zum Inhalt springen","Menü öffnen":"Menü öffnen","Hauptnavigation":"Hauptnavigation",
@@ -20,7 +20,7 @@
       "Unabhängige Projekte und Tools.":"Unabhängige Projekte und Tools.","Impressum":"Impressum","Datenschutz":"Datenschutz","Made with care · Hosted on Cloudflare Pages":"Made with care · Hosted on Cloudflare Pages"
     },
     en: {
-      "Die folgenden Scripts benötigen entweder Greasemonkey, Tampermonkey oder Violentmonkey. Außerdem wird immer der Wrapper benötigt!":"The following scripts require either Greasemonkey, Tampermonkey or Violentmonkey. The Wrapper is also always required!",
+      "Die folgenden Scripts benötigen, wenn man sie ohne eines meiner obigen Projekte ausführen möchte, entweder Greasemonkey, Tampermonkey oder Violentmonkey. Außerdem wird immer der Wrapper benötigt!":"The following scripts require Greasemonkey, Tampermonkey or Violentmonkey when run without one of my projects above. The Wrapper is always required!",
       "Projekt ansehen & mehr erfahren ↗":"View project & learn more ↗",
       "Tools, Clients & Scripts":"Tools, Clients & Scripts","zum Thema C&C-TA":"for C&C-TA",
       "Zum Inhalt springen":"Skip to content","Menü öffnen":"Open menu","Hauptnavigation":"Main navigation",
@@ -39,7 +39,7 @@
       "Unabhängige Projekte und Tools.":"Independent projects and tools.","Impressum":"Legal notice","Datenschutz":"Privacy","Made with care · Hosted on Cloudflare Pages":"Made with care · Hosted on Cloudflare Pages"
     },
     fr: {
-      "Die folgenden Scripts benötigen entweder Greasemonkey, Tampermonkey oder Violentmonkey. Außerdem wird immer der Wrapper benötigt!":"Les scripts suivants nécessitent Greasemonkey, Tampermonkey ou Violentmonkey. Le Wrapper est également toujours nécessaire !",
+      "Die folgenden Scripts benötigen, wenn man sie ohne eines meiner obigen Projekte ausführen möchte, entweder Greasemonkey, Tampermonkey oder Violentmonkey. Außerdem wird immer der Wrapper benötigt!":"Les scripts suivants nécessitent Greasemonkey, Tampermonkey ou Violentmonkey s’ils sont utilisés sans l’un de mes projets présentés ci-dessus. Le Wrapper reste toujours nécessaire !",
       "Projekt ansehen & mehr erfahren ↗":"Voir le projet et en savoir plus ↗",
       "Tools, Clients & Scripts":"Outils, clients et scripts","zum Thema C&C-TA":"pour C&C-TA",
       "Zum Inhalt springen":"Aller au contenu","Menü öffnen":"Ouvrir le menu","Hauptnavigation":"Navigation principale",
@@ -58,7 +58,7 @@
       "Unabhängige Projekte und Tools.":"Projets et outils indépendants.","Impressum":"Mentions légales","Datenschutz":"Confidentialité","Made with care · Hosted on Cloudflare Pages":"Réalisé avec soin · Hébergé sur Cloudflare Pages"
     },
     es: {
-      "Die folgenden Scripts benötigen entweder Greasemonkey, Tampermonkey oder Violentmonkey. Außerdem wird immer der Wrapper benötigt!":"Los siguientes scripts requieren Greasemonkey, Tampermonkey o Violentmonkey. ¡Además, siempre se necesita el Wrapper!",
+      "Die folgenden Scripts benötigen, wenn man sie ohne eines meiner obigen Projekte ausführen möchte, entweder Greasemonkey, Tampermonkey oder Violentmonkey. Außerdem wird immer der Wrapper benötigt!":"Los siguientes scripts requieren Greasemonkey, Tampermonkey o Violentmonkey cuando se ejecutan sin uno de mis proyectos anteriores. ¡El Wrapper sigue siendo siempre necesario!",
       "Projekt ansehen & mehr erfahren ↗":"Ver proyecto y más información ↗",
       "Tools, Clients & Scripts":"Herramientas, clientes y scripts","zum Thema C&C-TA":"para C&C-TA",
       "Zum Inhalt springen":"Saltar al contenido","Menü öffnen":"Abrir menú","Hauptnavigation":"Navegación principal",
