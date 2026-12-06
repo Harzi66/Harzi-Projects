@@ -80,3 +80,13 @@
   .ranking-feature-grid { grid-template-columns: 1fr; }
   .ranking-feature-grid .feature-card { min-height: unset; }
 }
+
+/* RankingTool screenshots: same gallery layout as the other project pages. */
+.ranking-gallery-grid { align-items: stretch; }
+.ranking-gallery-grid .ghost-shot { min-height: 100%; }
+.ranking-gallery-grid .ghost-shot > a { min-height: 260px; }
+.ranking-gallery-grid .ghost-shot figcaption { min-height: 142px; }
+.ranking-gallery-grid .ranking-shot-description { min-height: 58px; }
+@media (max-width: 700px) {
+  .ranking-gallery-grid .ghost-shot figcaption { min-height: 120px; }
+}
