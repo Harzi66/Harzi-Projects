@@ -26,3 +26,7 @@
 .download-actions{display:flex;flex-direction:column;align-items:flex-start;gap:13px;flex-shrink:0}
 @media(max-width:1000px){.scriptpack-hero::after{background-position:right center;opacity:.72;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 30%,#000 68%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 30%,#000 68%)}.scriptpack-hero{padding:72px 0 52px}.scriptpack-feature-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.project-content-grid{grid-template-columns:1fr;gap:20px}.download-panel{align-items:flex-start;flex-direction:column;padding:25px}.project-facts{gap:18px}.scriptpack-hero{padding:68px 0 48px}.scriptpack-hero::after{background-size:auto 78%;background-position:right bottom;opacity:.42;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 35%);mask-image:linear-gradient(180deg,transparent 0%,#000 35%)}.scriptpack-hero-inner{padding-bottom:170px}.scriptpack-feature-grid{grid-template-columns:1fr}.scriptpack-feature{min-height:unset}}
+
+/* Script Pack insights section */
+.scriptpack-insights{margin-top:30px;padding:24px 28px;border:1px dashed var(--border);border-radius:14px;background:rgba(255,255,255,.025);color:var(--muted)}
+.scriptpack-insights p{margin:0;line-height:1.7}
