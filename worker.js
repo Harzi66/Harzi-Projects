@@ -11,7 +11,7 @@ export default {
       "real-poi-bonus": "https://raw.githubusercontent.com/Harzi66/Tiberium_Alliances_Real_POI_Bonus_HE/main/Tiberium_Alliances_Real_POI_Bonus_HE.user.js",
       "tunnel-range": "https://raw.githubusercontent.com/Harzi66/CnC-TA_Tunnel-Range/main/CnC-TA-Tunnel-Range.user.js"
     };
-    const scriptVersionMatch = url.pathname.match(/^\\/api\\/script-version\\/([a-z0-9-]+)$/);
+    const scriptVersionMatch = url.pathname.match(/^\/api\/script-version\/([a-z0-9-]+)$/);
     if (scriptVersionMatch) {
       if (request.method !== "GET") return new Response("Method Not Allowed", { status: 405, headers: { Allow: "GET" } });
       const slug = scriptVersionMatch[1];
@@ -28,7 +28,7 @@ export default {
         });
         if (!upstream.ok) throw new Error("Script source returned " + upstream.status);
         const source = await upstream.text();
-        const version = source.match(/^\\s*\\/\\/\\s*@version\\s+([0-9]+(?:\\.[0-9]+){1,3})\\s*$/m)?.[1];
+        const version = source.match(/^\s*\/\/\s*@version\s+([0-9]+(?:\.[0-9]+){1,3})\s*$/m)?.[1];
         if (!version) throw new Error("No @version found in userscript header");
         const response = Response.json({ version, source: slug + " userscript header", checkedAt: new Date().toISOString() }, {
           headers: { "Cache-Control": "public, max-age=" + CACHE_TTL }
