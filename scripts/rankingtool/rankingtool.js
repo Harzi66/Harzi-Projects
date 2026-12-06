@@ -7,6 +7,6 @@ const apply=l=>{const d=D[langs.includes(l)?l:"en"];document.documentElement.lan
 apply(detect());
 sel.addEventListener("change",()=>{try{localStorage.setItem(store,sel.value)}catch{}apply(sel.value)});
 const versionNode=document.querySelector("#rankingtool-version");
-if(versionNode){fetch("/api/rankingtool-version",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Version endpoint unavailable");return r.json()}).then(data=>{if(typeof data.version!=="string"||!/^\\d+(?:\\.\\d+){1,3}$/.test(data.version))throw new Error("Invalid version");versionNode.textContent="v"+data.version}).catch(()=>{versionNode.textContent="–"})}
+if(versionNode){fetch("https://raw.githubusercontent.com/Harzi66/CnC-TA-RankingTool-HE/main/CnC-TA-RankingTool-HE.user.js",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Script source unavailable");return r.text()}).then(source=>{const match=source.match(/@version\s+([0-9]+(?:\.[0-9]+){1,3})/);if(!match)throw new Error("Version not found in script header");versionNode.textContent=match[1]}).catch(()=>{versionNode.textContent="–"})}
 const b=document.querySelector(".menu-toggle"),n=document.querySelector("#primary-nav");b.addEventListener("click",()=>{const o=n.classList.toggle("open");b.setAttribute("aria-expanded",String(o))});n.addEventListener("click",e=>{if(e.target.closest("a")){n.classList.remove("open");b.setAttribute("aria-expanded","false")}});document.querySelector("#year").textContent=String(new Date().getFullYear());
 })();
