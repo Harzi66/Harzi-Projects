@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Zwei getrennte Speicherfunktionen für Gebäudeaufstellungen und Off-Formationen. Mehrere benannte Speicherstände bleiben lokal im Browser erhalten und können später geladen oder gelöscht werden.">
+<meta name="theme-color" content="#0b1018">
+<title>Building &amp; Off-Saver HE – Harzi Projects</title>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../ghostfinder/ghostfinder.css">
+<script src="building-off-saver.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="../../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span><span class="sr-only">Menü öffnen</span></button>
+<label class="language-picker"><span class="sr-only" id="language-label">Sprache auswählen</span><select id="language-select" aria-labelledby="language-label"><option value="de">Deutsch</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select></label>
+<nav id="primary-nav" class="nav-links" aria-label="Hauptnavigation"><a href="../../" data-i18n="home">Startseite</a><a href="#features" data-i18n="featuresNav">Funktionen</a><a href="#screenshots" data-i18n="screensNav">Einblicke</a><a href="#source" data-i18n="sourceNav">Quellcode</a></nav>
+</div></header>
+<main id="main">
+<section class="ghost-hero"><div class="container ghost-hero-inner">
+<p class="eyebrow"><span class="pulse"></span> <span data-i18n="eyebrow">C&C TIBERIUM ALLIANCES · USERSCRIPT</span></p>
+<h1>Building &amp; Off-Saver</h1>
+<p class="ghost-lead" data-i18n="lead">Zwei getrennte Speicherfunktionen für Gebäudeaufstellungen und Off-Formationen. Mehrere benannte Speicherstände bleiben lokal im Browser erhalten und können später geladen oder gelöscht werden.</p>
+<div class="ghost-actions"><a class="button button-primary" href="https://raw.githubusercontent.com/Harzi66/CnC-TA-Building_-_Off-Saver-HE/main/CnC-TA-Building_%26_Off-Saver-HE.user.js" target="_blank" rel="noopener noreferrer" data-i18n="install">Script öffnen / installieren ↗</a><a class="button button-ghost" href="https://github.com/Harzi66/CnC-TA-Building_-_Off-Saver-HE" target="_blank" rel="noopener noreferrer" data-i18n="repository">Repository ansehen ↗</a></div>
+<div class="ghost-meta"><div><span data-i18n="version">Aktuelle Version</span><strong id="building-off-saver-version" class="version-value" aria-live="polite">…</strong></div><div><span data-i18n="game">Spiel</span><strong>C&amp;C Tiberium Alliances</strong></div><div><span data-i18n="requirement">Voraussetzung</span><strong data-i18n="requirements">Tampermonkey + Infernal Wrapper</strong></div></div>
+</div></section>
+<section class="section" id="features"><div class="container">
+<div class="section-heading"><div><p class="eyebrow" data-i18n="featureEyebrow">FUNKTIONEN</p><h2>Building &amp; Off-Saver HE – Funktionen</h2></div><p class="section-intro">Zwei getrennte Speicherfunktionen für Gebäudeaufstellungen und Off-Formationen. Mehrere benannte Speicherstände bleiben lokal im Browser erhalten und können später geladen oder gelöscht werden.</p></div>
+<div class="ghost-feature-grid">
+<article class="ghost-feature"><span>01</span><h3>Building Saver</h3><p>Gebäudeaufstellungen speichern und später wieder laden.</p></article>
+<article class="ghost-feature"><span>02</span><h3>Mehrere Layouts pro Basis</h3><p>Mehrere Gebäudeaufstellungen verwalten, jeweils getrennt pro eigener Basis.</p></article>
+<article class="ghost-feature"><span>03</span><h3>Eigene Namen</h3><p>Speicherständen individuelle Namen geben, damit sie leichter zuzuordnen sind.</p></article>
+<article class="ghost-feature"><span>04</span><h3>Off-Saver</h3><p>Off-Formationen unabhängig von den Gebäudeaufstellungen speichern und laden.</p></article>
+<article class="ghost-feature"><span>05</span><h3>Mehrere Formationen</h3><p>Mehrere Off-Formationen mit eigenen Namen verwalten.</p></article>
+<article class="ghost-feature"><span>06</span><h3>Lokal dauerhaft speichern</h3><p>Aufstellungen und Formationen werden im Browser über localStorage gespeichert und bleiben nach einem Browser-Neustart erhalten.</p></article>
+<article class="ghost-feature"><span>07</span><h3>Speicherstände löschen</h3><p>Einzelne gespeicherte Aufstellungen oder Formationen über die X-Schaltfläche entfernen.</p></article>
+<article class="ghost-feature"><span>08</span><h3>Ansichtsbezogene Untermenüs</h3><p>Die Funktionen stehen je nach Spielansicht über LAYOUT für Gebäudeaufstellungen und Formation für Off-Formationen bereit.</p></article>
+</div>
+<div class="ghost-note"><strong data-i18n="note">Wichtiger Hinweis</strong><p>Wichtiger Kompatibilitätshinweis: Wenn du zum Speichern deiner Angriffsformationen den Tiberium Alliances Formation Saver 2.3.3 aus dem SoO Script nutzt, musst du diesen dort deaktivieren und durch den Tiberium Alliances Formation Saver aus diesem Repository oder dem Script Pack ersetzen.</p></div>
+</div></section>
+<section class="section section-muted" id="screenshots"><div class="container">
+<div class="section-heading"><div><p class="eyebrow" data-i18n="screensEyebrow">EINBLICKE</p><h2>Building &amp; Off-Saver HE im Spiel</h2></div><p class="section-intro" data-i18n="screensIntro">Einblicke in die Oberfläche und die wichtigsten Funktionen des Scripts.</p></div>
+<div class="ghost-gallery-grid"><div class="ghost-gallery-pending"><span class="gallery-mark">▧</span><strong>Einblicke folgen</strong><span>Die Galerie ist vorbereitet und kann mit Original-Screenshots ergänzt werden.</span></div></div>
+</div></section>
+<section class="section" id="source"><div class="container ghost-download-panel"><div><p class="eyebrow" data-i18n="sourceEyebrow">QUELLCODE & INSTALLATION</p><h2 data-i18n="sourceTitle">Script und Quellcode auf GitHub.</h2><p>https://github.com/Harzi66/CnC-TA-Building_-_Off-Saver-HE</p></div><div class="ghost-actions"><a class="button button-primary" href="https://raw.githubusercontent.com/Harzi66/CnC-TA-Building_-_Off-Saver-HE/main/CnC-TA-Building_%26_Off-Saver-HE.user.js" target="_blank" rel="noopener noreferrer" data-i18n="install">Script öffnen / installieren ↗</a><a class="button button-ghost" href="https://github.com/Harzi66/CnC-TA-Building_-_Off-Saver-HE" target="_blank" rel="noopener noreferrer" data-i18n="repository">Repository ansehen ↗</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-main"><a class="brand" href="../../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a><p data-i18n="footer">Unabhängige Projekte und Tools.</p><div class="footer-links"><a href="../../impressum.html" data-i18n="legal">Impressum</a><a href="../../datenschutz.html" data-i18n="privacy">Datenschutz</a><a href="https://github.com/Harzi66" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Harzi Projects</span><span>Made with care · Hosted on Cloudflare</span></div><div class="container page-footer-actions"><a class="button button-ghost" href="../../" data-i18n="backHome">← Zurück zur Übersicht</a><a class="button button-ghost" href="#top" data-i18n="backToTop">Nach oben ↑</a></div></footer>
+</body></html>
