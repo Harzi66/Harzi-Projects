@@ -45,3 +45,8 @@
 .client-shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#080d14;padding:8px}
 .client-shot span{display:block;padding:12px 14px;border-top:1px solid #2d3b4d;color:#d0d9e3;font-size:12px;font-weight:600;letter-spacing:.01em}
 .gallery-hint{margin:20px 0 0;color:var(--muted);font-size:12px}
+
+/* Live-verified release version indicator */
+.version-indicator strong{display:inline-block;transition:color .2s ease,text-shadow .2s ease}
+.version-indicator.is-current strong{color:#55e68b;text-shadow:0 0 7px rgba(85,230,139,.72),0 0 16px rgba(85,230,139,.38)}
+.version-indicator.is-update-available strong{color:#f0bd58;text-shadow:0 0 8px rgba(240,189,88,.28)}
