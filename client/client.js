@@ -20,4 +20,28 @@
   apply(lang);selector.addEventListener("change",()=>{try{localStorage.setItem(key,selector.value);}catch{}apply(selector.value);});
   const button=document.querySelector(".menu-toggle"),nav=document.querySelector("#primary-nav");button.addEventListener("click",()=>{const open=nav.classList.toggle("open");button.setAttribute("aria-expanded",String(open));});nav.addEventListener("click",e=>{if(e.target.closest("a")){nav.classList.remove("open");button.setAttribute("aria-expanded","false");}});
   document.querySelector("#year").textContent=String(new Date().getFullYear());
+  const releaseApi="https://api.github.com/repos/Harzi66/Harzi-CnC-TA-Client/releases/latest";
+  const downloadButtons=[document.querySelector("#download-client-button"),document.querySelector("#download-client-button-bottom")].filter(Boolean);
+  const versionNodes=[document.querySelector("#current-client-version-top"),document.querySelector("#current-client-version-bottom")].filter(Boolean);
+  const versionIndicators=[document.querySelector("#version-indicator-top"),document.querySelector("#version-indicator-bottom")].filter(Boolean);
+  const checkLatestRelease=async()=>{
+    try{
+      const response=await fetch(releaseApi,{headers:{Accept:"application/vnd.github+json"},cache:"no-store"});
+      if(!response.ok)throw new Error("GitHub release query failed: "+response.status);
+      const release=await response.json();
+      if(release.draft||release.prerelease||!release.tag_name)throw new Error("No valid stable release returned");
+      const asset=(release.assets||[]).find(a=>/^Harzi-CnC-TA-Client-Setup-.*-x64\\.exe$/i.test(a.name)&&a.state==="uploaded");
+      if(!asset||!asset.browser_download_url)throw new Error("Windows x64 installer not found in latest release");
+      const version=String(release.tag_name).replace(/^v/i,"");
+      versionNodes.forEach(node=>{node.textContent="v"+version;});
+      downloadButtons.forEach(button=>{button.href=asset.browser_download_url;});
+      const isCurrent=versionNodes.every(node=>node.dataset.currentVersion===version);
+      versionIndicators.forEach(node=>{node.classList.toggle("is-current",isCurrent);node.classList.toggle("is-update-available",!isCurrent);node.title=isCurrent?"GitHub-Version bestätigt":"Eine neuere GitHub-Version ist verfügbar";});
+    }catch(error){
+      versionIndicators.forEach(node=>{node.classList.remove("is-current","is-update-available");node.title="GitHub-Version konnte nicht geprüft werden";});
+      console.warn("[Harzi Projects] GitHub release check failed:",error);
+    }
+  };
+  checkLatestRelease();
+
 })();
