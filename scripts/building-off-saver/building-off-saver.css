@@ -1,0 +1,4 @@
+/* Building & Off-Saver HE detail page: shares the Ghostfinder visual system */
+/* Hero background can be customized per script if a dedicated project artwork exists. */
+.ghost-hero::before{background:linear-gradient(115deg,#081321,#0c1724 55%,#111b27)}
+.ghost-hero::after{background:linear-gradient(90deg,rgba(5,12,21,.96),rgba(5,12,21,.45))}
