@@ -30,3 +30,11 @@
 /* Script Pack insights section */
 .scriptpack-insights{margin-top:30px;padding:24px 28px;border:1px dashed var(--border);border-radius:14px;background:rgba(255,255,255,.025);color:var(--muted)}
 .scriptpack-insights p{margin:0;line-height:1.7}
+
+/* Vertical screenshot gallery, following the Client project page */
+.scriptpack-gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:38px}
+.scriptpack-shot{display:block;min-width:0;margin:0;overflow:hidden;border:1px solid #3a4a5e;border-radius:12px;background:#080d14;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.scriptpack-shot a{display:block;line-height:0}
+.scriptpack-shot img{display:block;width:100%;height:auto;object-fit:contain;background:#080d14;padding:8px}
+.scriptpack-text-slot{min-height:76px;margin:0}
+@media(max-width:700px){.scriptpack-gallery{margin-top:28px}.scriptpack-shot img{padding:5px}.scriptpack-text-slot{min-height:58px}}
