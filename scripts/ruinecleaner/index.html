@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mehrere Ruinen innerhalb eines einstellbaren Suchradius finden und mit wenigen Klicks aus der lokalen Weltkartenplanung entfernen. Die entfernten Ruinen können während der laufenden Spielsitzung wiederhergestellt werden.">
+<meta name="theme-color" content="#0b1018">
+<title>CnC-TA-RuineCleaner – Harzi Projects</title>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../ghostfinder/ghostfinder.css">
+<script src="ruinecleaner.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="../../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span><span class="sr-only">Menü öffnen</span></button>
+<label class="language-picker"><span class="sr-only" id="language-label">Sprache auswählen</span><select id="language-select" aria-labelledby="language-label"><option value="de">Deutsch</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select></label>
+<nav id="primary-nav" class="nav-links" aria-label="Hauptnavigation"><a href="../../" data-i18n="home">Startseite</a><a href="#features" data-i18n="featuresNav">Funktionen</a><a href="#screenshots" data-i18n="screensNav">Einblicke</a><a href="#source" data-i18n="sourceNav">Quellcode</a></nav>
+</div></header>
+<main id="main">
+<section class="ghost-hero"><div class="container ghost-hero-inner">
+<p class="eyebrow"><span class="pulse"></span> <span data-i18n="eyebrow">C&C TIBERIUM ALLIANCES · USERSCRIPT</span></p>
+<h1>CnC-TA-RuineCleaner</h1>
+<p class="ghost-lead" data-i18n="lead">Mehrere Ruinen innerhalb eines einstellbaren Suchradius finden und mit wenigen Klicks aus der lokalen Weltkartenplanung entfernen. Die entfernten Ruinen können während der laufenden Spielsitzung wiederhergestellt werden.</p>
+<div class="ghost-actions"><a class="button button-primary" href="https://raw.githubusercontent.com/Harzi66/CnC-TA-RuineCleaner/main/CnC-TA-RuineCleaner.user.js" target="_blank" rel="noopener noreferrer" data-i18n="install">Script öffnen / installieren ↗</a><a class="button button-ghost" href="https://github.com/Harzi66/CnC-TA-RuineCleaner" target="_blank" rel="noopener noreferrer" data-i18n="repository">Repository ansehen ↗</a></div>
+<div class="ghost-meta"><div><span data-i18n="version">Aktuelle Version</span><strong id="ruinecleaner-version" class="version-value" aria-live="polite">…</strong></div><div><span data-i18n="game">Spiel</span><strong>C&amp;C Tiberium Alliances</strong></div><div><span data-i18n="requirement">Voraussetzung</span><strong data-i18n="requirements">Tampermonkey + Infernal Wrapper</strong></div></div>
+</div></section>
+<section class="section" id="features"><div class="container">
+<div class="section-heading"><div><p class="eyebrow" data-i18n="featureEyebrow">FUNKTIONEN</p><h2>CnC-TA-RuineCleaner – Funktionen</h2></div><p class="section-intro">Mehrere Ruinen innerhalb eines einstellbaren Suchradius finden und mit wenigen Klicks aus der lokalen Weltkartenplanung entfernen. Die entfernten Ruinen können während der laufenden Spielsitzung wiederhergestellt werden.</p></div>
+<div class="ghost-feature-grid">
+<article class="ghost-feature"><span>01</span><h3>Ruine auswählen</h3><p>Eine Ruine auf der Weltkarte anklicken und den Ruin Cleaner direkt über das Kontextmenü öffnen.</p></article>
+<article class="ghost-feature"><span>02</span><h3>Automatische Suche</h3><p>Die ausgewählte Ruine wird als Mittelpunkt übernommen; die Suche startet automatisch und wird nach einer Radiusänderung wiederholt.</p></article>
+<article class="ghost-feature"><span>03</span><h3>Suchradius einstellen</h3><p>Den Suchradius flexibel zwischen 1 und 50 Feldern festlegen.</p></article>
+<article class="ghost-feature"><span>04</span><h3>Suchbereiche kombinieren</h3><p>Weitere Ruinen als zusätzliche Mittelpunkte auswählen und Treffer aus mehreren Bereichen zusammenführen. Doppelte Koordinaten werden vermieden.</p></article>
+<article class="ghost-feature"><span>05</span><h3>Ruinen entfernen und wiederherstellen</h3><p>Gefundene Ruinen gesammelt aus der lokalen Weltkartenplanung entfernen und bei Bedarf in derselben Spielsitzung wiederherstellen.</p></article>
+<article class="ghost-feature"><span>06</span><h3>Eigene Sitzungshistorie</h3><p>Die vom Ruin Cleaner vorgenommenen Änderungen werden unabhängig von der History von The Movement verwaltet.</p></article>
+<article class="ghost-feature"><span>07</span><h3>Einstellungen speichern</h3><p>Suchradius, Fensterposition und manuelle Sprachauswahl bleiben erhalten.</p></article>
+<article class="ghost-feature"><span>08</span><h3>Mehrsprachige Oberfläche</h3><p>Deutsch, Englisch, Spanisch und Französisch; standardmäßig wird die Spielsprache erkannt.</p></article>
+</div>
+<div class="ghost-note"><strong data-i18n="note">Wichtiger Hinweis</strong><p>Ruin Cleaner verändert ausschließlich die lokale Weltkartenplanung. Beim erneuten Laden oder Neustart des Spiels erscheint wieder der vom Spiel gelieferte Weltzustand. Die Wiederherstellungsfunktion ist für die laufende Spielsitzung vorgesehen.</p></div>
+</div></section>
+<section class="section section-muted" id="screenshots"><div class="container">
+<div class="section-heading"><div><p class="eyebrow" data-i18n="screensEyebrow">EINBLICKE</p><h2>CnC-TA-RuineCleaner im Spiel</h2></div><p class="section-intro" data-i18n="screensIntro">Einblicke in die Oberfläche und die wichtigsten Funktionen des Scripts.</p></div>
+<div class="ghost-gallery-grid"><figure class="ghost-shot"><a href="images/Screenshot_1.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_1.png" alt="Ruin Cleaner im Ruinen-Kontextmenü"></a><figcaption><strong>Ruin Cleaner im Ruinen-Kontextmenü</strong><span>Eine Ruine auswählen und den Ruin Cleaner direkt aus dem Kontextmenü öffnen.</span></figcaption></figure>
+<figure class="ghost-shot"><a href="images/Screenshot_2.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_2.png" alt="Alternativer Aufruf über das Scripts-Menü"></a><figcaption><strong>Alternativer Aufruf über das Scripts-Menü</strong><span>Der Ruin Cleaner ist zusätzlich über den Eintrag im Scripts-Menü erreichbar.</span></figcaption></figure>
+<figure class="ghost-shot"><a href="images/Screenshot_6.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_6.png" alt="Fenster und Spracheinstellung"></a><figcaption><strong>Fenster und Spracheinstellung</strong><span>Sprache und Suchradius einstellen; das Fenster lässt sich über die Titelleiste verschieben.</span></figcaption></figure>
+<figure class="ghost-shot"><a href="images/Screenshot_3.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_3.png" alt="Gefundene Ruinen vor dem Entfernen"></a><figcaption><strong>Gefundene Ruinen vor dem Entfernen</strong><span>Die Trefferliste zeigt die gefundenen Ruinen mit ihren Koordinaten.</span></figcaption></figure>
+<figure class="ghost-shot"><a href="images/Screenshot_4.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_4.png" alt="Fortschritt beim Entfernen"></a><figcaption><strong>Fortschritt beim Entfernen</strong><span>Beim Entfernen werden die Ruinen nacheinander bearbeitet und der Fortschritt angezeigt.</span></figcaption></figure>
+<figure class="ghost-shot"><a href="images/Screenshot_5.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_5.png" alt="Entfernung abgeschlossen"></a><figcaption><strong>Entfernung abgeschlossen</strong><span>Nach Abschluss können die Änderungen mit der Wiederherstellungsfunktion zurückgesetzt werden.</span></figcaption></figure></div>
+</div></section>
+<section class="section" id="source"><div class="container ghost-download-panel"><div><p class="eyebrow" data-i18n="sourceEyebrow">QUELLCODE & INSTALLATION</p><h2 data-i18n="sourceTitle">Script und Quellcode auf GitHub.</h2><p>https://github.com/Harzi66/CnC-TA-RuineCleaner</p></div><div class="ghost-actions"><a class="button button-primary" href="https://raw.githubusercontent.com/Harzi66/CnC-TA-RuineCleaner/main/CnC-TA-RuineCleaner.user.js" target="_blank" rel="noopener noreferrer" data-i18n="install">Script öffnen / installieren ↗</a><a class="button button-ghost" href="https://github.com/Harzi66/CnC-TA-RuineCleaner" target="_blank" rel="noopener noreferrer" data-i18n="repository">Repository ansehen ↗</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-main"><a class="brand" href="../../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a><p data-i18n="footer">Unabhängige Projekte und Tools.</p><div class="footer-links"><a href="../../impressum.html" data-i18n="legal">Impressum</a><a href="../../datenschutz.html" data-i18n="privacy">Datenschutz</a><a href="https://github.com/Harzi66" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Harzi Projects</span><span>Made with care · Hosted on Cloudflare</span></div><div class="container page-footer-actions"><a class="button button-ghost" href="../../" data-i18n="backHome">← Zurück zur Übersicht</a><a class="button button-ghost" href="#top" data-i18n="backToTop">Nach oben ↑</a></div></footer>
+</body></html>
