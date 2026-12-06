@@ -50,3 +50,8 @@
 .version-indicator strong{display:inline-block;transition:color .2s ease,text-shadow .2s ease}
 .version-indicator.is-current strong{color:#55e68b;text-shadow:0 0 7px rgba(85,230,139,.72),0 0 16px rgba(85,230,139,.38)}
 .version-indicator.is-update-available strong{color:#f0bd58;text-shadow:0 0 8px rgba(240,189,88,.28)}
+
+/* Navigation buttons at the bottom of the client project page */
+.page-bottom-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:34px;padding-bottom:34px}
+html{scroll-behavior:smooth}
+@media(max-width:520px){.page-bottom-nav{flex-direction:column;align-items:stretch}.page-bottom-nav .button{text-align:center}}
