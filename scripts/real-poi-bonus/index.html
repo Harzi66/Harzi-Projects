@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Eine umfangreich erweiterte Version des ursprünglichen Real-POI-Bonus-Scripts von petui. Ergänzt die POI-Bonus-Anzeige um Rangprognosen, ein lokales Ereignisarchiv, automatische Hintergrundsynchronisierung und Kartenavigation.">
+<meta name="theme-color" content="#0b1018">
+<title>Real POI Bonus HE – Harzi Projects</title>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../ghostfinder/ghostfinder.css">
+<script src="real-poi-bonus.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="../../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span><span class="sr-only">Menü öffnen</span></button>
+<label class="language-picker"><span class="sr-only" id="language-label">Sprache auswählen</span><select id="language-select" aria-labelledby="language-label"><option value="de">Deutsch</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select></label>
+<nav id="primary-nav" class="nav-links" aria-label="Hauptnavigation"><a href="../../" data-i18n="home">Startseite</a><a href="#features" data-i18n="featuresNav">Funktionen</a><a href="#screenshots" data-i18n="screensNav">Einblicke</a><a href="#source" data-i18n="sourceNav">Quellcode</a></nav>
+</div></header>
+<main id="main">
+<section class="ghost-hero"><div class="container ghost-hero-inner">
+<p class="eyebrow"><span class="pulse"></span> <span data-i18n="eyebrow">C&C TIBERIUM ALLIANCES · USERSCRIPT</span></p>
+<h1>Real POI Bonus</h1>
+<p class="ghost-lead" data-i18n="lead">Eine umfangreich erweiterte Version des ursprünglichen Real-POI-Bonus-Scripts von petui. Ergänzt die POI-Bonus-Anzeige um Rangprognosen, ein lokales Ereignisarchiv, automatische Hintergrundsynchronisierung und Kartenavigation.</p>
+<div class="ghost-actions"><a class="button button-primary" href="https://raw.githubusercontent.com/Harzi66/Tiberium_Alliances_Real_POI_Bonus_HE/main/Tiberium_Alliances_Real_POI_Bonus_HE.user.js" target="_blank" rel="noopener noreferrer" data-i18n="install">Script öffnen / installieren ↗</a><a class="button button-ghost" href="https://github.com/Harzi66/Tiberium_Alliances_Real_POI_Bonus_HE" target="_blank" rel="noopener noreferrer" data-i18n="repository">Repository ansehen ↗</a></div>
+<div class="ghost-meta"><div><span data-i18n="version">Aktuelle Version</span><strong id="real-poi-bonus-version" class="version-value" aria-live="polite">…</strong></div><div><span data-i18n="game">Spiel</span><strong>C&amp;C Tiberium Alliances</strong></div><div><span data-i18n="requirement">Voraussetzung</span><strong data-i18n="requirements">Tampermonkey + Infernal Wrapper</strong></div></div>
+</div></section>
+<section class="section" id="features"><div class="container">
+<div class="section-heading"><div><p class="eyebrow" data-i18n="featureEyebrow">FUNKTIONEN</p><h2>Real POI Bonus HE – Funktionen</h2></div><p class="section-intro">Eine umfangreich erweiterte Version des ursprünglichen Real-POI-Bonus-Scripts von petui. Ergänzt die POI-Bonus-Anzeige um Rangprognosen, ein lokales Ereignisarchiv, automatische Hintergrundsynchronisierung und Kartenavigation.</p></div>
+<div class="ghost-feature-grid">
+<article class="ghost-feature"><span>01</span><h3>POI-Bonus-Übersicht</h3><p>Informationen zum aktuell ausgewählten Point of Interest sowie Allianzbonus und aktuellem Allianzrang anzeigen.</p></article>
+<article class="ghost-feature"><span>02</span><h3>Rangprognosen</h3><p>Benötigte POI-Punkte für möglichen Rangaufstieg oder Rangabstieg berechnen und realistische sowie optimistische Prognosen gegenüberstellen.</p></article>
+<article class="ghost-feature"><span>03</span><h3>Eigene POIs</h3><p>Eigene POIs des jeweiligen Typs einschließlich Koordinaten und Stufen auflisten; Koordinaten anklicken, um die Weltkarte auf den POI zu zentrieren.</p></article>
+<article class="ghost-feature"><span>04</span><h3>Lokales Ereignisarchiv</h3><p>Gewonnene und verlorene POI-Ereignisse lokal speichern. Beim ersten Start erfolgt ein historischer Datenabgleich; später werden neue Ereignisse inkrementell synchronisiert.</p></article>
+<article class="ghost-feature"><span>05</span><h3>Sieben POI-Kategorien</h3><p>Tiberium, Kristall, Energie, Infanterie, Fahrzeuge (Uran), Luftwaffe und Resonanz getrennt anzeigen.</p></article>
+<article class="ghost-feature"><span>06</span><h3>Archiv durchsuchen</h3><p>Archivierte Ereignisse anhand von Koordinaten suchen und per Klick direkt zur entsprechenden Kartenposition navigieren.</p></article>
+<article class="ghost-feature"><span>07</span><h3>Konfiguration</h3><p>Aufbewahrungsdauer, maximale POI-Stufe für Prognosen und Filter für gewonnene bzw. verlorene POI einstellen.</p></article>
+<article class="ghost-feature"><span>08</span><h3>Mehrsprachigkeit</h3><p>Deutsch, Englisch, Französisch und Spanisch.</p></article>
+</div>
+<div class="ghost-note"><strong data-i18n="note">Wichtiger Hinweis</strong><p>Originalautor: petui. Weiterentwicklung und Ergänzungen: Harzi. Die im Script-Header gefundene aktuelle Version ist 1.5.3.</p></div>
+</div></section>
+<section class="section section-muted" id="screenshots"><div class="container">
+<div class="section-heading"><div><p class="eyebrow" data-i18n="screensEyebrow">EINBLICKE</p><h2>Real POI Bonus HE im Spiel</h2></div><p class="section-intro" data-i18n="screensIntro">Einblicke in die Oberfläche und die wichtigsten Funktionen des Scripts.</p></div>
+<div class="ghost-gallery-grid"><figure class="ghost-shot"><a href="images/Screenshot_1.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_1.png" alt="POI-Bonus-Übersicht"></a><figcaption><strong>POI-Bonus-Übersicht</strong><span>Die Übersicht zum ausgewählten POI, Allianzbonus und den möglichen Rangveränderungen.</span></figcaption></figure>
+<figure class="ghost-shot"><a href="images/Screenshot_2.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_2.png" alt="POI-Ereignisarchiv"></a><figcaption><strong>POI-Ereignisarchiv</strong><span>Das lokale Archiv mit gespeicherten gewonnenen und verlorenen POI-Ereignissen.</span></figcaption></figure>
+<figure class="ghost-shot"><a href="images/Screenshot_3.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_3.png" alt="Archivoptionen und Einstellungen"></a><figcaption><strong>Archivoptionen und Einstellungen</strong><span>Aufbewahrungsdauer, Prognose-Maximalstufe und Archivfilter konfigurieren.</span></figcaption></figure></div>
+</div></section>
+<section class="section" id="source"><div class="container ghost-download-panel"><div><p class="eyebrow" data-i18n="sourceEyebrow">QUELLCODE & INSTALLATION</p><h2 data-i18n="sourceTitle">Script und Quellcode auf GitHub.</h2><p>https://github.com/Harzi66/Tiberium_Alliances_Real_POI_Bonus_HE</p></div><div class="ghost-actions"><a class="button button-primary" href="https://raw.githubusercontent.com/Harzi66/Tiberium_Alliances_Real_POI_Bonus_HE/main/Tiberium_Alliances_Real_POI_Bonus_HE.user.js" target="_blank" rel="noopener noreferrer" data-i18n="install">Script öffnen / installieren ↗</a><a class="button button-ghost" href="https://github.com/Harzi66/Tiberium_Alliances_Real_POI_Bonus_HE" target="_blank" rel="noopener noreferrer" data-i18n="repository">Repository ansehen ↗</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-main"><a class="brand" href="../../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a><p data-i18n="footer">Unabhängige Projekte und Tools.</p><div class="footer-links"><a href="../../impressum.html" data-i18n="legal">Impressum</a><a href="../../datenschutz.html" data-i18n="privacy">Datenschutz</a><a href="https://github.com/Harzi66" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Harzi Projects</span><span>Made with care · Hosted on Cloudflare</span></div><div class="container page-footer-actions"><a class="button button-ghost" href="../../" data-i18n="backHome">← Zurück zur Übersicht</a><a class="button button-ghost" href="#top" data-i18n="backToTop">Nach oben ↑</a></div></footer>
+</body></html>
