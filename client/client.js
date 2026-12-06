@@ -33,7 +33,6 @@
       const asset=(release.assets||[]).find(a=>/^Harzi-CnC-TA-Client-Setup-.*-x64\\.exe$/i.test(a.name)&&a.state==="uploaded");
       if(!asset||!asset.browser_download_url)throw new Error("Windows x64 installer not found in latest release");
       const version=String(release.tag_name).replace(/^v/i,"");
-      versionNodes.forEach(node=>{node.textContent="v"+version;});
       downloadButtons.forEach(button=>{button.href=asset.browser_download_url;});
       const isCurrent=versionNodes.every(node=>node.dataset.currentVersion===version);
       versionIndicators.forEach(node=>{node.classList.toggle("is-current",isCurrent);node.classList.toggle("is-update-available",!isCurrent);node.title=isCurrent?"GitHub-Version bestätigt":"Eine neuere GitHub-Version ist verfügbar";});
