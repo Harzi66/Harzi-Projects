@@ -1,43 +1,158 @@
 <!doctype html>
 <html lang="de">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Informationen zur Firefox-Erweiterung von Harzi's C&C TA Script Pack.">
-<meta name="theme-color" content="#0b1018">
-<title>Harzi's C&C TA Firefox-Erweiterung – Harzi Projects</title>
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="firefox-addon.css">
-<script src="firefox-addon.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Harzi's C&C TA Firefox-Erweiterung – zentrale Verwaltung von Userscripts für Command & Conquer: Tiberium Alliances.">
+  <meta name="theme-color" content="#0b1018">
+  <title>Harzi's C&C TA Firefox-Erweiterung – Harzi Projects</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="firefox-addon.css">
+  <script src="firefox-addon.js" defer></script>
 </head>
 <body>
-<a class="skip-link" href="#main">Zum Inhalt springen</a>
-<header class="site-header"><div class="container nav-wrap">
-<a class="brand" href="../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span><span class="sr-only">Menü öffnen</span></button>
-<label class="language-picker"><span class="sr-only" id="language-label">Sprache auswählen</span><select id="language-select" aria-labelledby="language-label"><option value="de">Deutsch</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select></label>
-<nav id="primary-nav" class="nav-links" aria-label="Hauptnavigation"><a href="../" data-i18n="home">Startseite</a><a href="#features" data-i18n="featuresNav">Funktionen</a><a href="#privacy" data-i18n="privacyNav">Datenschutz</a></nav>
-</div></header>
-<main id="main">
-<section class="firefox-hero">
-<div class="container firefox-hero-inner">
-<p class="eyebrow"><span class="pulse"></span> <span data-i18n="eyebrow">BROWSER-ERWEITERUNG · FIREFOX</span></p>
-<h1>Harzi's C&amp;C TA Firefox-Erweiterung</h1>
-<p class="project-lead" data-i18n="lead">Die Firefox-Erweiterung für das Harzi's C&amp;C TA Script Pack – mit zentralen Informationen zur Nutzung und zum Datenschutz.</p>
-<div class="project-hero-actions"><a class="button button-primary" href="https://github.com/Harzi66/Harzis-CnC-TA-Script-Pack" target="_blank" rel="noopener noreferrer" data-i18n="projectButton">Projekt auf GitHub ↗</a><a class="button button-ghost" href="#features" data-i18n="discover">Funktionen entdecken ↓</a></div>
-<div class="project-facts"><div><span data-i18n="browser">Browser</span><strong>Mozilla Firefox</strong></div><div><span data-i18n="project">Projekt</span><strong>Harzi's C&amp;C TA Script Pack</strong></div></div>
-</div></section>
-<section class="section" id="features"><div class="container">
-<div class="section-heading"><div><p class="eyebrow" data-i18n="featuresEyebrow">FUNKTIONEN</p><h2 data-i18n="featuresTitle">Scripts zentral verwalten</h2></div><p class="section-intro" data-i18n="featuresIntro">Die Erweiterung unterstützt die Verwaltung und Nutzung der ausgewählten Userscripts im Spiel.</p></div>
-<div class="scriptpack-feature-grid">
-<article class="scriptpack-feature"><span>01</span><h3 data-i18n="f1">Scripts aktivieren</h3><p data-i18n="f1t">Enthaltene Scripts einzeln aktivieren oder deaktivieren.</p></article>
-<article class="scriptpack-feature"><span>02</span><h3 data-i18n="f2">Einstellungen speichern</h3><p data-i18n="f2t">Die für die Funktion erforderlichen Einstellungen lokal im Browser speichern.</p></article>
-<article class="scriptpack-feature"><span>03</span><h3 data-i18n="f3">Updates prüfen</h3><p data-i18n="f3t">Prüfen, ob aktualisierte Versionen der Scripts verfügbar sind.</p></article>
-<article class="scriptpack-feature"><span>04</span><h3 data-i18n="f4">Im Spiel nutzen</h3><p data-i18n="f4t">Ausgewählte Userscripts auf den vorgesehenen Spielseiten laden und ausführen.</p></article>
-</div></div></section>
-<section class="section section-muted" id="privacy"><div class="container source-panel">
-<div><p class="eyebrow" data-i18n="privacyEyebrow">DATENSCHUTZ</p><h2 data-i18n="privacyTitle">Einstellungen bleiben lokal.</h2><p data-i18n="privacyText">Die Datenschutzerklärung beschreibt die lokale Speicherung der erforderlichen Einstellungen und erläutert, welche technischen Verbindungen beim Abruf von Script-Dateien entstehen können.</p></div>
-<a class="button button-primary" href="https://github.com/Harzi66/Harzis-CnC-TA-Script-Pack/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer" data-i18n="privacyButton">Datenschutzerklärung ↗</a>
-</div></section>
-</main>
-<footer class="site-footer"><div class="container footer-main"><a class="brand" href="../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a><p data-i18n="footer">Unabhängige Projekte und Tools.</p><div class="footer-links"><a href="../impressum.html" data-i18n="legal">Impressum</a><a href="../datenschutz.html" data-i18n="privacyLink">Datenschutz</a><a href="https://github.com/Harzi66" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Harzi Projects</span><span>Made with care · Hosted on Cloudflare</span></div></footer>
-</body></html>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../" aria-label="Harzi Projects Startseite"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span><span class="sr-only">Menü öffnen</span></button>
+      <label class="language-picker"><span class="sr-only" id="language-label">Sprache auswählen</span><select id="language-select" aria-labelledby="language-label"><option value="de">Deutsch</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select></label>
+      <nav id="primary-nav" class="nav-links" aria-label="Hauptnavigation">
+        <a href="../" data-i18n="home">Startseite</a>
+        <a href="#features" data-i18n="featuresNav">Funktionen</a>
+        <a href="#insights" data-i18n="insightsNav">Einblicke</a>
+        <a href="#download" data-i18n="downloadNav">Installation</a>
+        <a href="#privacy" data-i18n="privacyNav">Datenschutz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="project-hero firefox-addon-hero">
+      <div class="container project-hero-inner">
+        <p class="eyebrow"><span class="pulse"></span> <span data-i18n="eyebrow">BROWSER-ERWEITERUNG · CHROME</span></p>
+        <h1>Harzi's C&amp;C TA Firefox-Erweiterung</h1>
+        <p class="project-lead" data-i18n="lead">Eine Browser-Erweiterung zur zentralen Verwaltung von Userscripts für Command &amp; Conquer: Tiberium Alliances.</p>
+        <div class="project-hero-actions">
+          <a class="button button-primary" href="https://addons.mozilla.org/en-US/firefox/addon/harzi-s-c-c-ta-script-pack/" target="_blank" rel="noopener noreferrer" data-i18n="storeButton">Im Firefox Add-ons öffnen ↗</a>
+          <a class="button button-ghost" href="#features" data-i18n="discoverFeatures">Funktionen entdecken ↓</a>
+        </div>
+        <div class="project-facts">
+          <div><span data-i18n="currentVersion">Aktuelle Version</span><strong id="firefox-addon-version">…</strong></div>
+          <div><span data-i18n="platform">Browser</span><strong>Mozilla Firefox</strong></div>
+          <div><span data-i18n="distribution">Veröffentlichung</span><strong>Firefox Add-ons</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container project-content-grid">
+        <div>
+          <p class="eyebrow" data-i18n="aboutEyebrow">ÜBER DAS PROJEKT</p>
+          <h2 data-i18n="aboutTitle">Userscripts zentral verwalten</h2>
+        </div>
+        <div class="project-copy">
+          <p data-i18n="aboutText">Harzi's C&amp;C TA Script Pack ist eine kostenlose, von mir entwickelte Browser-Erweiterung für Command &amp; Conquer: Tiberium Alliances. Sie bündelt die Verwaltung der eingebetteten Userscripts an einem zentralen Ort.</p>
+          <p data-i18n="sourceText">Die Erweiterung stellt die ausgewählten Scripts im Spiel bereit, ohne dass dafür beispielsweise Tampermonkey geladen werden muss. Die Scripts können unabhängig voneinander aktualisiert werden, sodass nicht für jede Script-Änderung eine neue Version der Erweiterung erforderlich ist. Wichtig: Wenn du andere Script-Pakete oder Scripts über Tampermonkey verwendest, darf zur Vermeidung von Konflikten jeweils nur eine Instanz desselben Scripts aktiviert sein.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow" data-i18n="featuresEyebrow">FUNKTIONEN</p><h2 data-i18n="featuresTitle">Die wichtigsten Möglichkeiten</h2></div>
+          <p class="section-intro" data-i18n="featuresIntro">Die Erweiterung konzentriert sich auf Verwaltung, Einstellungen und Aktualisierung der Userscripts.</p>
+        </div>
+        <div class="scriptpack-feature-grid">
+          <article class="scriptpack-feature"><span>01</span><h3 data-i18n="feature1Title">Scripts verwalten</h3><p data-i18n="feature1Text">Enthaltene Scripts einzeln aktivieren oder deaktivieren.</p></article>
+          <article class="scriptpack-feature"><span>02</span><h3 data-i18n="feature2Title">Einstellungen speichern</h3><p data-i18n="feature2Text">Die gewählten Einstellungen und Zustände lokal im Browser speichern.</p></article>
+          <article class="scriptpack-feature"><span>03</span><h3 data-i18n="feature3Title">Updates prüfen</h3><p data-i18n="feature3Text">Prüfen, ob aktualisierte Versionen der Scripts verfügbar sind.</p></article>
+          <article class="scriptpack-feature"><span>04</span><h3 data-i18n="feature4Title">Scripts im Spiel nutzen</h3><p data-i18n="feature4Text">Ausgewählte Userscripts auf den vorgesehenen Spielseiten laden und ausführen.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="insights">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow" data-i18n="insightsEyebrow">EINBLICKE</p><h2 data-i18n="insightsTitle">Einblicke in das Script Pack</h2></div>
+          <p class="section-intro" data-i18n="insightsIntro">Hier zeigen wir dir anhand von Screenshots die Oberfläche, wichtige Funktionen und die Bedienung der Erweiterung.</p>
+        </div>
+        <p class="section-intro scriptpack-gallery-intro" data-i18n="firstScreenshotText">Hier siehst du die Ansicht, wenn du das Script Pack installiert hast. Bei der Erstinstallation erscheinen hier einige vorgegebene Scripts, die du natürlich wieder an- oder abwählen kannst. Danach werden die Scripts entsprechend deiner Auswahl angezeigt.</p>
+        <div class="scriptpack-gallery">
+          <figure class="scriptpack-shot">
+            <a href="../scriptpack/images/Screenshot_1.png" target="_blank" rel="noopener noreferrer" aria-label="Screenshot 1 in Originalgröße öffnen">
+              <img src="../scriptpack/images/Screenshot_1.png" alt="Harzi's C&C TA Script Pack – Screenshot 1" loading="eager">
+            </a>
+          </figure>
+          <p class="section-intro scriptpack-gallery-intro" data-i18n="secondScreenshotText">Hier siehst du die Einstellungsmöglichkeiten des Script Packs. Im Bereich „Script Pack“ kannst du festlegen, ob automatisch nach neuen Script-Versionen gesucht werden soll und ob du Hinweise zu verfügbaren Updates erhalten möchtest. Ich rate dazu, hier beide Checkboxen zu aktivieren, da du sonst nicht über Script-Updates informiert wirst. Ein Bild, wie das aussieht, kommt weiter unten.</p>
+          <figure class="scriptpack-shot">
+            <a href="../scriptpack/images/Screenshot_2.png" target="_blank" rel="noopener noreferrer" aria-label="Screenshot 2 in Originalgröße öffnen">
+              <img src="../scriptpack/images/Screenshot_2.png" alt="Harzi's C&C TA Script Pack – Screenshot 2" loading="lazy">
+            </a>
+          </figure>
+          <p class="section-intro scriptpack-gallery-intro" data-i18n="thirdScreenshotText">Hier siehst du die zentrale Scriptverwaltung des Script Packs. Auf der linken Seite findest du die verschiedenen Script-Kategorien, über die du schnell zu den jeweiligen Bereichen wechseln kannst. Die Zahl neben jeder Kategorie zeigt dir, wie viele Scripts dort enthalten sind. Im rechten Bereich werden dir die Scripts der ausgewählten Kategorie angezeigt. Zu jedem Script findest du eine kurze Beschreibung, die installierte Version sowie ein Zahnrad für eventuell vorhandene individuelle Einstellungen. Über den Schalter ganz rechts kannst du jedes Script einzeln aktivieren oder deaktivieren. Über die Auswahl oberhalb der Scriptliste kannst du außerdem eine komplette Sektion auf einmal aktivieren. Wichtig: Änderungen werden erst wirksam, wenn du auf „Änderungen übernehmen – Spiel neu laden“ klickst. Erst dadurch werden deine Einstellungen übernommen und das Spiel neu geladen. Im unteren Bereich erhältst du zusätzlich eine Übersicht über die Anzahl deiner installierten und aktivierten Scripts sowie die aktuell verwendete Script-Pack-Version. Über „Alle aktualisieren“ kannst du verfügbare Script-Updates gesammelt anstoßen.</p>
+          <figure class="scriptpack-shot">
+            <a href="../scriptpack/images/Screenshot_3.png" target="_blank" rel="noopener noreferrer" aria-label="Screenshot 3 in Originalgröße öffnen">
+              <img src="../scriptpack/images/Screenshot_3.png" alt="Harzi's C&C TA Script Pack – Screenshot 3" loading="lazy">
+            </a>
+          </figure>
+          <p class="section-intro scriptpack-gallery-intro" data-i18n="fourthScreenshotText">Hier siehst du die Detailansicht eines einzelnen Scripts. Über das Zahnrad neben einem Script öffnet sich dieses Informationsfenster, in dem du alle wichtigen Angaben zum jeweiligen Script findest. Im oberen Bereich werden dir der Name und die aktuell installierte Version angezeigt. Unter „Beschreibung“ erhältst du eine kurze Erläuterung zum Zweck des Scripts. Der Abschnitt „Funktionen“ zeigt dir übersichtlich, welche Möglichkeiten das Script bietet. Besonders interessant ist der Bereich „Herkunft &amp; Weiterentwicklung“. Hier findest du Angaben zum Autor, zur Version und zum ursprünglichen GitHub-Repository. Über die bereitgestellten Links kannst du direkt das Repository aufrufen, das Script herunterladen oder die README-Datei mit weiteren Informationen einsehen. So kannst du dich jederzeit informieren, was ein Script macht, welche Funktionen es mitbringt und woher es stammt, ohne dafür das Spiel oder das Script Pack verlassen zu müssen.</p>
+          <figure class="scriptpack-shot">
+            <a href="../scriptpack/images/Screenshot_4.png" target="_blank" rel="noopener noreferrer" aria-label="Screenshot 4 in Originalgröße öffnen">
+              <img src="../scriptpack/images/Screenshot_4.png" alt="Harzi's C&C TA Script Pack – Screenshot 4" loading="lazy">
+            </a>
+          </figure>
+          <p class="section-intro scriptpack-gallery-intro" data-i18n="fifthScreenshotText">Wie oben bereits angekündigt siehst du hier noch einmal, wie die Anzeige aussieht, wenn du die beiden Checkboxen aktiviert hast.<br><br>Sind beide Optionen aktiviert, informiert dich das Script Pack über neue Versionen deiner Scripts. Gibt es Aktualisierungen, werden diese übersichtlich mit Scriptnamen und verfügbarer Versionsnummer angezeigt. Zusätzlich siehst du, wann die letzte Prüfung durchgeführt wurde und wie viele Updates gefunden wurden.</p>
+          <figure class="scriptpack-shot">
+            <a href="../scriptpack/images/Screenshot_5.png" target="_blank" rel="noopener noreferrer" aria-label="Screenshot 5 in Originalgröße öffnen">
+              <img src="../scriptpack/images/Screenshot_5.png" alt="Harzi's C&C TA Script Pack – Screenshot 5" loading="lazy">
+            </a>
+          </figure>
+          <p class="section-intro scriptpack-gallery-intro" data-i18n="sixthScreenshotText">Hier siehst du einen Ausschnitt aus der Scriptverwaltung mit drei beispielhaften Scripts. Jedes Script wird mit seinem Namen, einer kurzen Funktionsbeschreibung und der aktuell installierten Version dargestellt. Anhand der Versionsnummer kannst du jederzeit erkennen, welche Version eines Scripts bei dir installiert ist. Sollte eine neuere Version verfügbar sein, wird dir dies in der Scriptverwaltung entsprechend farblich angezeigt. Um das Update auszuführen genügt ein Klick auf die grün hervorgehobene Versionsnummer. Danach solltest du einen Neustart des Spiels durchführen.</p>
+          <figure class="scriptpack-shot">
+            <a href="../scriptpack/images/Screenshot_6.png" target="_blank" rel="noopener noreferrer" aria-label="Screenshot 6 in Originalgröße öffnen">
+              <img src="../scriptpack/images/Screenshot_6.png" alt="Harzi's C&C TA Script Pack – Screenshot 6" loading="lazy">
+            </a>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="container download-panel">
+        <div>
+          <p class="eyebrow" data-i18n="downloadEyebrow">INSTALLATION &amp; UPDATES</p>
+          <h2 data-i18n="downloadTitle">Über den Firefox Add-ons</h2>
+          <p data-i18n="downloadText">Die Erweiterung wird über den offiziellen Firefox Add-ons bereitgestellt. Dort findest du die Installation sowie die jeweils veröffentlichte Version.</p>
+          <div class="download-version"><span data-i18n="stableVersion">Aktuelle Version</span><strong id="firefox-addon-version-download">…</strong></div>
+        </div>
+        <div class="download-actions">
+          <a class="button button-primary" href="https://addons.mozilla.org/en-US/firefox/addon/harzi-s-c-c-ta-script-pack/" target="_blank" rel="noopener noreferrer" data-i18n="downloadButton">Zum Firefox Add-ons ↗</a>
+          <a class="text-link" href="https://github.com/Harzi66/Harzis-CnC-TA-Script-Pack/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer" data-i18n="repoButton">Datenschutzerklärung ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="privacy">
+      <div class="container source-panel">
+        <div><p class="eyebrow" data-i18n="privacyEyebrow">DATENSCHUTZ</p><h2 data-i18n="privacyTitle">Einstellungen bleiben lokal.</h2><p data-i18n="privacyText">Laut Datenschutzerklärung übermittelt das Script Pack keine vom Projekt erhobenen personenbezogenen Daten an den Entwickler. Für die Funktion erforderliche Einstellungen werden lokal im Browser gespeichert. Beim Abruf von Script-Dateien können die jeweiligen Hosting-Dienste technisch bedingte Verbindungsdaten verarbeiten.</p></div>
+        <a class="button button-secondary" href="https://github.com/Harzi66/Harzis-CnC-TA-Script-Pack/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer" data-i18n="privacyButton">Datenschutzerklärung ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="brand" href="../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a><p data-i18n="footer">Unabhängige Projekte und Tools.</p><div class="footer-links"><a href="../impressum.html" data-i18n="legal">Impressum</a><a href="../datenschutz.html" data-i18n="privacyLink">Datenschutz</a><a href="https://github.com/Harzi66" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> Harzi Projects</span><span data-i18n="host">Mit Sorgfalt erstellt · Gehostet auf Cloudflare</span></div>
+  </footer>
+
+  <nav class="page-bottom-nav container" aria-label="Seitennavigation">
+    <a class="button button-secondary" href="../" data-i18n="backToProjects">← Zurück</a>
+    <a class="button button-secondary" href="#main" data-i18n="backToTop">↑ Nach Oben</a>
+  </nav>
+
+</body>
+</html>
