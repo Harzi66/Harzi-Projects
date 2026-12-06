@@ -46,13 +46,15 @@
 .client-shot span{display:block;padding:12px 14px;border-top:1px solid #2d3b4d;color:#d0d9e3;font-size:12px;font-weight:600;letter-spacing:.01em}
 .gallery-hint{margin:20px 0 0;color:var(--muted);font-size:12px}
 
-/* Live-verified release version indicator: neutral until GitHub confirms the version */
+/* Both version labels use the same verified GitHub release state */
 .project-facts .version-indicator strong,
 .download-version.version-indicator strong{display:inline-block;color:var(--text);text-shadow:none;transition:color .2s ease,text-shadow .2s ease}
 .project-facts .version-indicator.is-current strong,
 .download-version.version-indicator.is-current strong{color:#55e68b;text-shadow:0 0 7px rgba(85,230,139,.72),0 0 16px rgba(85,230,139,.38)}
 .project-facts .version-indicator.is-update-available strong,
 .download-version.version-indicator.is-update-available strong{color:#f0bd58;text-shadow:0 0 8px rgba(240,189,88,.28)}
+.project-facts .version-indicator.is-unverified strong,
+.download-version.version-indicator.is-unverified strong{color:var(--text);text-shadow:none}
 
 /* Navigation buttons at the bottom of the client project page */
 .page-bottom-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:34px;padding-bottom:34px}
