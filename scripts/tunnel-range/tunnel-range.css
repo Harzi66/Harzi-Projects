@@ -1,0 +1,8 @@
+/* Clean project-page hero: no background or title artwork. */
+.ghost-hero::before,
+.ghost-hero::after {
+  background: none !important;
+}
+.ghost-hero {
+  background: #07111d;
+}
