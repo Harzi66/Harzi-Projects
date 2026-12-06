@@ -38,3 +38,6 @@
 .scriptpack-shot img{display:block;width:100%;height:auto;object-fit:contain;background:#080d14;padding:8px}
 .scriptpack-text-slot{min-height:76px;margin:0}
 @media(max-width:700px){.scriptpack-gallery{margin-top:28px}.scriptpack-shot img{padding:5px}.scriptpack-text-slot{min-height:58px}}
+
+/* Full-width explanatory text above the first insight screenshot */
+.scriptpack-gallery-intro{width:100%;max-width:none;margin:0 0 0;font-size:15px;line-height:1.85;color:var(--muted)}
