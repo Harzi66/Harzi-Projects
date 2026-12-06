@@ -1,12 +1,49 @@
-.firefox-hero{position:relative;isolation:isolate;overflow:hidden;padding:88px 0 62px;background:#040e1a;border-bottom:1px solid var(--line)}
-.firefox-hero::before,.firefox-hero::after{content:"";position:absolute;inset:0;pointer-events:none}
-.firefox-hero::before{z-index:-2;background:#040e1a url("firefox-addon-background.webp") center center / cover no-repeat}
-.firefox-hero::after{z-index:-1;background:url("firefox-addon-hero.webp") right center / auto 100% no-repeat;opacity:.98;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.08) 19%,rgba(0,0,0,.55) 34%,#000 51%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.08) 19%,rgba(0,0,0,.55) 34%,#000 51%)}
-.firefox-hero-inner{position:relative;z-index:1}.firefox-hero h1{max-width:900px;font-size:clamp(42px,7vw,76px);overflow-wrap:anywhere}
-.project-lead{max-width:720px;color:#b4c1d0;font-size:18px;line-height:1.75}.project-hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.project-facts{display:flex;gap:34px;flex-wrap:wrap;margin-top:52px;padding-top:22px;border-top:1px solid #334255}.project-facts div{display:flex;flex-direction:column;gap:4px}
-.project-facts span{font-size:11px;color:var(--muted)}.project-facts strong{font-size:14px;color:var(--text)}
-.scriptpack-feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.scriptpack-feature{min-height:190px;padding:22px;border:1px solid #2d3d50;border-radius:10px;background:linear-gradient(155deg,#172333,#111a26)}
-.scriptpack-feature>span{display:inline-block;margin-bottom:20px;color:var(--accent2);font-size:11px;font-weight:800;letter-spacing:.12em}.scriptpack-feature h3{margin:0 0 8px;font-size:16px}.scriptpack-feature p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
-@media(max-width:1000px){.firefox-hero::after{background-position:right center;opacity:.72;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 30%,#000 68%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 30%,#000 68%)}.firefox-hero{padding:72px 0 52px}.scriptpack-feature-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:700px){.firefox-hero{padding:68px 0 48px}.firefox-hero::after{background-size:auto 78%;background-position:right bottom;opacity:.42;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 35%);mask-image:linear-gradient(180deg,transparent 0%,#000 35%)}.firefox-hero-inner{padding-bottom:170px}.project-facts{gap:18px}.scriptpack-feature-grid{grid-template-columns:1fr}.scriptpack-feature{min-height:unset}}
+.firefox-addon-hero{position:relative;isolation:isolate;overflow:hidden;padding:88px 0 62px;background:#040e1a;border-bottom:1px solid var(--line)}
+.firefox-addon-hero::before,.firefox-addon-hero::after{content:"";position:absolute;inset:0;pointer-events:none}
+.firefox-addon-hero::before{z-index:-2;background:#040e1a url("firefox-addon-background.webp") center center / cover no-repeat}
+.firefox-addon-hero::after{z-index:-1;background:url("firefox-addon-hero.webp") right center / auto 100% no-repeat;opacity:.98;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.08) 19%,rgba(0,0,0,.55) 34%,#000 51%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.08) 19%,rgba(0,0,0,.55) 34%,#000 51%)}
+.firefox-addon-hero-inner{position:relative;z-index:1}
+.firefox-addon-hero h1{max-width:900px;font-size:clamp(42px,7vw,76px);overflow-wrap:anywhere}
+.project-lead{max-width:720px;color:#b4c1d0;font-size:18px;line-height:1.75}
+.project-hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.project-facts{display:flex;gap:34px;flex-wrap:wrap;margin-top:52px;padding-top:22px;border-top:1px solid #334255}
+.project-facts div{display:flex;flex-direction:column;gap:4px}
+.project-facts span,.download-version span{font-size:11px;color:var(--muted)}
+.project-facts strong{font-size:14px;color:var(--text)}
+.project-content-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.project-content-grid h2,.download-panel h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-.04em;margin:0}
+.project-copy{color:var(--muted);font-size:14px;line-height:1.85}
+.scriptpack-feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.scriptpack-feature{min-height:190px;padding:22px;border:1px solid #2d3d50;border-radius:10px;background:linear-gradient(155deg,#172333,#111a26)}
+.scriptpack-feature>span{display:inline-block;margin-bottom:20px;color:var(--accent2);font-size:11px;font-weight:800;letter-spacing:.12em}
+.scriptpack-feature h3{margin:0 0 8px;font-size:16px}
+.scriptpack-feature p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+.download-panel{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:35px;border:1px solid #354354;border-radius:12px;background:linear-gradient(115deg,#151f2c,#101722)}
+.download-panel>div:first-child{max-width:650px}
+.download-panel p:not(.eyebrow){color:var(--muted);font-size:13px;margin:15px 0}
+.download-version{display:flex;gap:18px;align-items:center;margin-top:20px}
+.download-version strong{color:var(--green);font-size:14px}
+.download-actions{display:flex;flex-direction:column;align-items:flex-start;gap:13px;flex-shrink:0}
+@media(max-width:1000px){.firefox-addon-hero::after{background-position:right center;opacity:.72;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 30%,#000 68%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 30%,#000 68%)}.firefox-addon-hero{padding:72px 0 52px}.scriptpack-feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.project-content-grid{grid-template-columns:1fr;gap:20px}.download-panel{align-items:flex-start;flex-direction:column;padding:25px}.project-facts{gap:18px}.firefox-addon-hero{padding:68px 0 48px}.firefox-addon-hero::after{background-size:auto 78%;background-position:right bottom;opacity:.42;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 35%);mask-image:linear-gradient(180deg,transparent 0%,#000 35%)}.firefox-addon-hero-inner{padding-bottom:170px}.scriptpack-feature-grid{grid-template-columns:1fr}.scriptpack-feature{min-height:unset}}
+
+/* Script Pack insights section */
+.scriptpack-insights{margin-top:30px;padding:24px 28px;border:1px dashed var(--border);border-radius:14px;background:rgba(255,255,255,.025);color:var(--muted)}
+.scriptpack-insights p{margin:0;line-height:1.7}
+
+/* Vertical screenshot gallery, following the Client project page */
+.scriptpack-gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:38px}
+.scriptpack-shot{display:block;min-width:0;margin:0;overflow:hidden;border:1px solid #3a4a5e;border-radius:12px;background:#080d14;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.scriptpack-shot a{display:block;line-height:0}
+.scriptpack-shot img{display:block;width:100%;height:auto;object-fit:contain;background:#080d14;padding:8px}
+.scriptpack-text-slot{min-height:76px;margin:0}
+@media(max-width:700px){.scriptpack-gallery{margin-top:28px}.scriptpack-shot img{padding:5px}.scriptpack-text-slot{min-height:58px}}
+
+/* Full-width explanatory text above the first insight screenshot */
+.scriptpack-gallery-intro{width:100%;max-width:none;margin:28px 0;font-size:15px;line-height:1.85;color:var(--muted)}
+
+
+/* Navigation buttons at the bottom of the Script Pack project page */
+.page-bottom-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:34px;padding-bottom:34px}
+html{scroll-behavior:smooth}
+@media(max-width:520px){.page-bottom-nav{flex-direction:column;align-items:stretch}.page-bottom-nav .button{text-align:center}}
