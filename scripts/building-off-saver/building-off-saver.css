@@ -1,8 +1,42 @@
-/* Clean project-page hero: no background or title artwork. */
+/* Building & Off-Saver: three-layer hero using the uploaded project artwork. */
+.ghost-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #050c15;
+}
 .ghost-hero::before,
 .ghost-hero::after {
-  background: none !important;
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
 }
-.ghost-hero {
-  background: #07111d;
+.ghost-hero::before {
+  z-index: -2;
+  background: url("images/building-off-saver-background.webp") center / cover no-repeat;
+}
+.ghost-hero::after {
+  z-index: -1;
+  background:
+    linear-gradient(90deg,
+      rgba(5, 12, 21, .96) 0%,
+      rgba(5, 12, 21, .82) 27%,
+      rgba(5, 12, 21, .34) 56%,
+      rgba(5, 12, 21, .08) 100%),
+    url("images/building-off-saver-hero.webp") center right / cover no-repeat;
+}
+.ghost-hero-inner {
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 700px) {
+  .ghost-hero::after {
+    background:
+      linear-gradient(90deg,
+        rgba(5, 12, 21, .97) 0%,
+        rgba(5, 12, 21, .88) 45%,
+        rgba(5, 12, 21, .48) 100%),
+      url("images/building-off-saver-hero.webp") 62% center / cover no-repeat;
+  }
 }
