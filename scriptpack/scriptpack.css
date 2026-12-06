@@ -40,4 +40,4 @@
 @media(max-width:700px){.scriptpack-gallery{margin-top:28px}.scriptpack-shot img{padding:5px}.scriptpack-text-slot{min-height:58px}}
 
 /* Full-width explanatory text above the first insight screenshot */
-.scriptpack-gallery-intro{width:100%;max-width:none;margin:0 0 0;font-size:15px;line-height:1.85;color:var(--muted)}
+.scriptpack-gallery-intro{width:100%;max-width:none;margin:28px 0;font-size:15px;line-height:1.85;color:var(--muted)}
