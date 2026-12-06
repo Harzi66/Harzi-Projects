@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0b1018">
 <title>Tunnel Range – Harzi Projects</title>
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../ghostfinder/ghostfinder.css">
+<link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../ghostfinder/ghostfinder.css"><link rel="stylesheet" href="tunnel-range.css">
 <script src="tunnel-range.js" defer></script>
 </head>
 <body id="top">
@@ -15,7 +15,7 @@
 <a class="brand" href="../../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span><span class="sr-only">Menü öffnen</span></button>
 <label class="language-picker"><span class="sr-only" id="language-label">Sprache auswählen</span><select id="language-select" aria-labelledby="language-label"><option value="de">Deutsch</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select></label>
-<nav id="primary-nav" class="nav-links" aria-label="Hauptnavigation"><a href="../../" data-i18n="home">Startseite</a><a href="#features" data-i18n="featuresNav">Funktionen</a><a href="#screenshots" data-i18n="screensNav">Einblicke</a><a href="#source" data-i18n="sourceNav">Quellcode</a></nav>
+<nav id="primary-nav" class="nav-links" aria-label="Hauptnavigation"><a href="../../" data-i18n="home">Startseite</a><a href="#features" data-i18n="featuresNav">Funktionen</a><a href="#source" data-i18n="sourceNav">Quellcode</a></nav>
 </div></header>
 <main id="main">
 <section class="ghost-hero"><div class="container ghost-hero-inner">
@@ -27,27 +27,9 @@
 </div></section>
 <section class="section" id="features"><div class="container">
 <div class="section-heading"><div><p class="eyebrow" data-i18n="featureEyebrow">FUNKTIONEN</p><h2>Tunnel Range – Funktionen</h2></div><p class="section-intro">Visualisiert Tunnel-Reichweiten auf der Weltkarte und analysiert, wie nahe Allianzbasen zur Tunnelaktivierung beitragen. Das Script kombiniert Karten-Overlays mit einem Ingame-Kontrollfenster und einer OFF-Auswertung für jeden konfigurierten Tunnel.</p></div>
-<div class="ghost-feature-grid">
-<article class="ghost-feature"><span>01</span><h3>Tunnel-Reichweiten</h3><p>Die 7-Felder-Tunnelspawn-Reichweite um konfigurierte Tunnel darstellen; die Flächenfüllung kann optional transparent eingeblendet werden.</p></article>
-<article class="ghost-feature"><span>02</span><h3>U-Waffen-Reichweiten</h3><p>Zusätzlich Reichweiten von 8, 10 und 12 Feldern visualisieren.</p></article>
-<article class="ghost-feature"><span>03</span><h3>Tunnel verwalten</h3><p>Tunnel per Koordinateneingabe oder durch Auswahl eines Kartenfeldes hinzufügen. Bereiche individuell einfärben, aktivieren, deaktivieren, ein- oder ausblenden und entfernen.</p></article>
-<article class="ghost-feature"><span>04</span><h3>Außenposten erkennen</h3><p>NPC-Camps vom CampType 3 innerhalb der 7-Felder-Reichweite erkennen und optional mit ihrem Level beschriften.</p></article>
-<article class="ghost-feature"><span>05</span><h3>Überlappende Bereiche</h3><p>Außenposten in mehreren aktivierten Tunnelbereichen neutral grau markieren. Die Markierung behauptet nicht, welcher Tunnel den Außenposten erzeugt hat.</p></article>
-<article class="ghost-feature"><span>06</span><h3>Allianz-OFF analysieren</h3><p>Allianzbasen innerhalb eines 4-Felder-Radius anhand der tatsächlichen OFF-Stufe und der erforderlichen Aktivierungsstufe bewerten.</p></article>
-<article class="ghost-feature"><span>07</span><h3>Aktivierungsbeitrag berechnen</h3><p>Jede qualifizierende Basis trägt 20 Prozent bis maximal 100 Prozent bei. Der Durchschnitt der fünf stärksten qualifizierenden OFF-Basen wird ausgewiesen.</p></article>
-<article class="ghost-feature"><span>08</span><h3>Bedienung und Speicherung</h3><p>Verschiebbares Kontrollfenster, Eintrag im Scripts-Menü, mehrsprachige Oberfläche und lokal gespeicherte Einstellungen.</p></article>
-</div>
-<div class="ghost-note"><strong data-i18n="note">Wichtiger Hinweis</strong><p>Die hier dokumentierte Version 0.2.77 ist eine aktive Entwicklungs- und Diagnoseversion. Bei überlappenden Tunnelbereichen kann derzeit nicht zuverlässig bestimmt werden, welcher Tunnel einen Außenposten ursprünglich erzeugt hat; solche Treffer werden neutral markiert.</p></div>
+
 </div></section>
-<section class="section section-muted" id="screenshots"><div class="container">
-<div class="section-heading"><div><p class="eyebrow" data-i18n="screensEyebrow">EINBLICKE</p><h2>Tunnel Range im Spiel</h2></div><p class="section-intro" data-i18n="screensIntro">Einblicke in die Oberfläche und die wichtigsten Funktionen des Scripts.</p></div>
-<div class="ghost-gallery-grid"><figure class="ghost-shot"><a href="images/Screenshot_1.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_1.png" alt="Eintrag im Scripts-Menü"></a><figcaption><strong>Eintrag im Scripts-Menü</strong><span>Tunnel Spawn Range wird direkt über das Scripts-Menü des Spiels geöffnet.</span></figcaption></figure>
-<figure class="ghost-shot"><a href="images/Screenshot_2.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_2.png" alt="Kontrollfenster und Einstellungen"></a><figcaption><strong>Kontrollfenster und Einstellungen</strong><span>Koordinaten eingeben, Tunnel-Reichweite und U-Waffen-Modus auswählen sowie Anzeigeoptionen festlegen.</span></figcaption></figure>
-<figure class="ghost-shot"><a href="images/Screenshot_3.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_3.png" alt="Tunnel direkt auf der Karte auswählen"></a><figcaption><strong>Tunnel direkt auf der Karte auswählen</strong><span>Über die Kartenauswahl einen Tunnel direkt durch Anklicken eines Kartenfeldes hinzufügen.</span></figcaption></figure>
-<figure class="ghost-shot"><a href="images/Screenshot_4.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_4.png" alt="Zusätzliche Spielansicht"></a><figcaption><strong>Zusätzliche Spielansicht</strong><span>Weitere Ansicht der Tunnel-Reichweiten auf der Weltkarte.</span></figcaption></figure>
-<figure class="ghost-shot"><a href="images/Screenshot_5.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_5.png" alt="Zusätzliche Spielansicht"></a><figcaption><strong>Zusätzliche Spielansicht</strong><span>Beispielansicht des Scripts in der Spielumgebung.</span></figcaption></figure>
-<figure class="ghost-shot"><a href="images/Screenshot_6.png" target="_blank" rel="noopener noreferrer"><img src="images/Screenshot_6.png" alt="Zusätzliche Spielansicht"></a><figcaption><strong>Zusätzliche Spielansicht</strong><span>Weitere Darstellung im laufenden Spiel.</span></figcaption></figure></div>
-</div></section>
+
 <section class="section" id="source"><div class="container ghost-download-panel"><div><p class="eyebrow" data-i18n="sourceEyebrow">QUELLCODE & INSTALLATION</p><h2 data-i18n="sourceTitle">Script und Quellcode auf GitHub.</h2><p>https://github.com/Harzi66/CnC-TA_Tunnel-Range</p></div><div class="ghost-actions"><a class="button button-primary" href="https://raw.githubusercontent.com/Harzi66/CnC-TA_Tunnel-Range/main/CnC-TA-Tunnel-Range.user.js" target="_blank" rel="noopener noreferrer" data-i18n="install">Script öffnen / installieren ↗</a><a class="button button-ghost" href="https://github.com/Harzi66/CnC-TA_Tunnel-Range" target="_blank" rel="noopener noreferrer" data-i18n="repository">Repository ansehen ↗</a></div></div></section>
 </main>
 <footer class="site-footer"><div class="container footer-main"><a class="brand" href="../../"><span class="brand-mark">H</span><span>HARZI <b>PROJECTS</b></span></a><p data-i18n="footer">Unabhängige Projekte und Tools.</p><div class="footer-links"><a href="../../impressum.html" data-i18n="legal">Impressum</a><a href="../../datenschutz.html" data-i18n="privacy">Datenschutz</a><a href="https://github.com/Harzi66" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Harzi Projects</span><span>Made with care · Hosted on Cloudflare</span></div><div class="container page-footer-actions"><a class="button button-ghost" href="../../" data-i18n="backHome">← Zurück zur Übersicht</a><a class="button button-ghost" href="#top" data-i18n="backToTop">Nach oben ↑</a></div></footer>
