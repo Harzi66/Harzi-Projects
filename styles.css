@@ -118,3 +118,6 @@ h1 span,.contact-inner h2 span{color:var(--accent2)}
 .resource-disclaimer{margin:24px 0 0;color:#77889c;font-size:11px;line-height:1.6}
 @media(max-width:950px){.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.resource-grid{grid-template-columns:1fr}.resource-card{min-height:unset;padding:20px;gap:14px}.resource-icon{flex-basis:46px;width:46px;height:46px;font-size:24px}.resource-card h3{font-size:16px}}
+
+.resource-text-link{display:inline-block;margin-top:11px;color:var(--accent2);font-size:12px;font-weight:750;text-decoration:none;transition:color .2s ease}
+.resource-text-link:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
