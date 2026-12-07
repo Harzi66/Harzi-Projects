@@ -121,3 +121,8 @@ h1 span,.contact-inner h2 span{color:var(--accent2)}
 
 .resource-text-link{display:inline-block;margin-top:11px;color:var(--accent2);font-size:12px;font-weight:750;text-decoration:none;transition:color .2s ease}
 .resource-text-link:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+.resource-card-placeholder{border-style:dashed;border-color:#53657a;background:linear-gradient(145deg,rgba(23,36,51,.55),rgba(13,26,39,.45));box-shadow:none}
+.resource-card-placeholder .resource-icon{border-style:dashed;color:#91a0b2;background:rgba(29,48,67,.45)}
+.resource-card-placeholder h3{color:#c1cad5}
+.resource-card-placeholder p{color:#8292a5}
