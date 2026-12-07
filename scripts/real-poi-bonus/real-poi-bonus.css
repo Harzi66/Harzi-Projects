@@ -44,3 +44,12 @@
   }
   .ghost-hero-inner { padding-bottom: 30px; }
 }
+
+/* Real POI Bonus screenshot gallery – aligned with the other project pages. */
+.real-poi-gallery { margin-top: 28px; }
+.real-poi-gallery .ghost-shot > a { min-height: 250px; }
+.real-poi-gallery .ghost-shot img { max-height: 390px; }
+@media (max-width: 700px) {
+  .real-poi-gallery .ghost-shot > a { min-height: 210px; }
+  .real-poi-gallery .ghost-shot img { max-height: 440px; }
+}
