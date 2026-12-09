@@ -84,14 +84,6 @@
   const supported = Object.keys(dictionaries);
   const storageKey = "harzi-projects-language";
   const getSaved = () => { try { const v = localStorage.getItem(storageKey); return supported.includes(v) ? v : null; } catch { return null; } };
-  const detect = () => {
-    const preferences = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
-    for (const preference of preferences) {
-      const code = String(preference).toLowerCase().split(/[-_]/)[0];
-      if (supported.includes(code)) return code;
-    }
-    return "en";
-  };
   const selector = document.querySelector("#language-select");
 
   // Keep the original page text so every language can be selected immediately,
@@ -149,7 +141,7 @@
       }
     });
   }
-  applyLanguage(getSaved() || detect());
+  applyLanguage(getSaved() || (selector && selector.value) || "de");
   if (selector) selector.addEventListener("change", () => {
     try { localStorage.setItem(storageKey, selector.value); } catch {}
     applyLanguage(selector.value);
