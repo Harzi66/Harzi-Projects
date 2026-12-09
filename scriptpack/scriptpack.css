@@ -47,3 +47,26 @@
 .page-bottom-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:34px;padding-bottom:34px}
 html{scroll-behavior:smooth}
 @media(max-width:520px){.page-bottom-nav{flex-direction:column;align-items:stretch}.page-bottom-nav .button{text-align:center}}
+
+
+/* Expandable included-script catalogue */
+.script-catalog-hint{display:flex;align-items:flex-start;gap:14px;margin:0 0 22px;padding:17px 20px;border:1px solid rgba(226,190,103,.38);border-radius:12px;background:rgba(226,190,103,.07);color:var(--muted)}
+.script-catalog-hint>span{display:grid;place-items:center;flex:0 0 30px;height:30px;border-radius:50%;background:rgba(226,190,103,.14);color:var(--accent2);font-size:21px;font-weight:700}
+.script-catalog-hint p{margin:0;font-size:13px;line-height:1.7}
+.script-catalog-hint strong{color:var(--text)}
+.script-accordion{display:grid;gap:11px}
+.script-accordion-item{overflow:hidden;border:1px solid #344255;border-radius:12px;background:linear-gradient(145deg,#172231,#101722)}
+.script-accordion-item>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 21px;cursor:pointer;list-style:none;color:var(--text);font-weight:700}
+.script-accordion-item>summary::-webkit-details-marker{display:none}
+.script-accordion-item>summary:after{content:"⌄";margin-left:8px;color:var(--accent2);font-size:20px;transition:transform .2s ease}
+.script-accordion-item[open]>summary:after{transform:rotate(180deg)}
+.script-accordion-item>summary:hover{background:rgba(255,255,255,.035)}
+.accordion-count{margin-left:auto;color:var(--muted);font-size:11px;font-weight:500;white-space:nowrap}
+.script-accordion-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;padding:0 21px 14px;border-top:1px solid #2d3b4d}
+.script-credit{padding:15px 0;border-bottom:1px solid rgba(120,140,160,.16);min-width:0}
+.script-credit h3{margin:0 0 5px;color:var(--text);font-size:14px}
+.script-credit p{margin:0 0 7px;color:var(--muted);font-size:12px;line-height:1.6}
+.script-credit small{display:block;color:#aab8c8;font-size:11px;line-height:1.55}
+.script-credit small b{color:#d8e0e9}
+.script-catalog-footnote{margin:17px 0 0;color:var(--muted);font-size:11px;line-height:1.6}
+@media(max-width:700px){.script-accordion-content{grid-template-columns:1fr;padding-left:16px;padding-right:16px}.script-accordion-item>summary{padding:16px}.script-catalog-hint{padding:14px}}
