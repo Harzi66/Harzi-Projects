@@ -70,3 +70,6 @@ html{scroll-behavior:smooth}
 .script-credit small b{color:#d8e0e9}
 .script-catalog-footnote{margin:17px 0 0;color:var(--muted);font-size:11px;line-height:1.6}
 @media(max-width:700px){.script-accordion-content{grid-template-columns:1fr;padding-left:16px;padding-right:16px}.script-accordion-item>summary{padding:16px}.script-catalog-hint{padding:14px}}
+
+/* Keep the script catalogue heading clear of the sticky navigation. */
+#included-scripts{scroll-margin-top:104px}
